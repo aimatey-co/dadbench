@@ -1,0 +1,1146 @@
+[
+ {
+  "sitting": "T1",
+  "n": 1,
+  "joke": "Why did the coffee bean start a podcast? Because it wanted to spill the beans with a fresh brew of hot takes!",
+  "source": "round1",
+  "topic": "coffee",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 2,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "canon",
+  "topic": "books",
+  "rating": 3
+ },
+ {
+  "sitting": "T1",
+  "n": 3,
+  "joke": "I tried starting a solipsism club, but the membership drive failed\u2014turns out I was the only one who believed I signed up.",
+  "source": "round2",
+  "topic": "solipsism",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 4,
+  "joke": "Why did the garden hose break up with the sprinkler? Because it felt their relationship was always under too much pressure, and it just needed space to unwind.",
+  "source": "round2",
+  "topic": "garden hoses",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 5,
+  "joke": "Why did the actuary refuse to sit at the bottom of the life table? Because every time he reached the final row, he said it was just too grave a situation to table!",
+  "source": "round1",
+  "topic": "actuarial life tables",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 6,
+  "joke": "Why did the WiFi router break up with the ethernet cable? It said their relationship was too wired, and it needed space to broadcast on its own frequency.",
+  "source": "baseline",
+  "topic": "wifi routers",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 7,
+  "joke": "Why did the seagull refuse to share its fries? Because it said, \"These are gull-ty pleasures, and I'm not winging it for free!\"",
+  "source": "round1",
+  "topic": "seagulls",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 8,
+  "joke": "I got a mattress made entirely of springs. The salesman said I\u2019d wake up with a spring in my step, but mostly I just wake up with one in my back.",
+  "source": "baseline",
+  "topic": "mattresses",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 9,
+  "joke": "Why did the escalator start a podcast? Because it was tired of only moving in steps and finally wanted to raise its own voice!",
+  "source": "round1",
+  "topic": "escalators",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 10,
+  "joke": "Why did the mattress apply for a solo apartment? Because it was tired of being constantly boxed in by its spring-loaded relationship!",
+  "source": "round1",
+  "topic": "mattresses",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 11,
+  "joke": "Why did the coffee file a police report? It got mugged.",
+  "source": "canon",
+  "topic": "coffee",
+  "rating": 3
+ },
+ {
+  "sitting": "T1",
+  "n": 12,
+  "joke": "I'm convinced I'm the only real mind, so my jokes have a guaranteed audience of one\u2014talk about solipsistic stand-up!",
+  "source": "round1",
+  "topic": "solipsism",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 13,
+  "joke": "I told my printer it was running low on ink, and now it\u2019s just sitting there feeling blue\u2014turns out it was cyan-ically depressed.",
+  "source": "round2",
+  "topic": "printers",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 14,
+  "joke": "I named my dog Coffee because every morning he grounds me.",
+  "source": "baseline",
+  "topic": "coffee",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 15,
+  "joke": "I told my kids about solipsism\u2014that only my mind is sure to exist. They said, \"Cool, Dad, then you're definitely imagining this grounding.\"",
+  "source": "baseline",
+  "topic": "solipsism",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 16,
+  "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+  "source": "canon",
+  "topic": "calendars",
+  "rating": 4
+ },
+ {
+  "sitting": "T1",
+  "n": 17,
+  "joke": "I tried asking my mailbox for dating advice, but it said it\u2019s strictly post-romantic\u2014it only handles letters, not relationships.",
+  "source": "round2",
+  "topic": "mailboxes",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 18,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "canon",
+  "topic": "noodles",
+  "rating": 4
+ },
+ {
+  "sitting": "T1",
+  "n": 19,
+  "joke": "I bought a cheese calendar, but by August it was full of holes\u2014turns out every month was just getting grated expectations.",
+  "source": "round2",
+  "topic": "calendars",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 20,
+  "joke": "I walked up a broken escalator yesterday and realized life is a lot like that\u2014full of steps, zero lift, and everyone behind you is annoyed you're in the way.",
+  "source": "baseline",
+  "topic": "escalators",
+  "rating": 2
+ },
+ {
+  "sitting": "T1",
+  "n": 21,
+  "joke": "Seagulls are terrible drivers \u2014 they never use turn signals, they always drop in unannounced, and if they hit you, it's just a hit-and-gull.",
+  "source": "baseline",
+  "topic": "seagulls",
+  "rating": 1
+ },
+ {
+  "sitting": "T1",
+  "n": 22,
+  "joke": "Why don't skeletons fight each other? They don't have the guts.",
+  "source": "canon",
+  "topic": "skeletons",
+  "rating": 3
+ },
+ {
+  "sitting": "T1",
+  "n": 23,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "canon",
+  "topic": "octopuses",
+  "rating": 3
+ },
+ {
+  "sitting": "T1",
+  "n": 24,
+  "joke": "I asked a giraffe for relationship tips, but he just said romance is tough when you\u2019re always looking down on people\u2014guess he\u2019s just naturally condescending.",
+  "source": "round2",
+  "topic": "giraffes",
+  "rating": 1
+ },
+ {
+  "sitting": "T2",
+  "n": 1,
+  "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+  "source": "canon",
+  "topic": "calendars",
+  "rating": 4
+ },
+ {
+  "sitting": "T2",
+  "n": 2,
+  "joke": "What do calendars call a private party? Date-only.",
+  "source": "round3",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 3,
+  "joke": "I bought a cheese calendar, but by August it was full of holes\u2014turns out every month was just getting grated expectations.",
+  "source": "round2",
+  "topic": "calendars",
+  "rating": 1
+ },
+ {
+  "sitting": "T2",
+  "n": 4,
+  "joke": "What do seagulls call a beach cab? A gull-uber.",
+  "source": "round3",
+  "topic": "seagulls",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 5,
+  "joke": "Why'd the mailbox fail? Poor address.",
+  "source": "round3",
+  "topic": "mailboxes",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 6,
+  "joke": "What do actuaries call life tables? Mortality boards.",
+  "source": "round3",
+  "topic": "actuarial life tables",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 7,
+  "joke": "What do you call a sad mattress? A downer bed.",
+  "source": "round3",
+  "topic": "mattresses",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 8,
+  "joke": "I tried asking my mailbox for dating advice, but it said it\u2019s strictly post-romantic\u2014it only handles letters, not relationships.",
+  "source": "round2",
+  "topic": "mailboxes",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 9,
+  "joke": "What do giraffes wear? Tall tees.",
+  "source": "round3",
+  "topic": "giraffes",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 10,
+  "joke": "What do you call a punchy fluid? Non-Newtonian fist.",
+  "source": "round3",
+  "topic": "non-Newtonian fluids",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 11,
+  "joke": "What do you call an avocado that won? A guac star.",
+  "source": "round3",
+  "topic": "avocados",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 12,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "canon",
+  "topic": "books",
+  "rating": 4
+ },
+ {
+  "sitting": "T2",
+  "n": 13,
+  "joke": "What do garden hoses use for social media? Hose-htags.",
+  "source": "round3",
+  "topic": "garden hoses",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 14,
+  "joke": "I tried starting a solipsism club, but the membership drive failed\u2014turns out I was the only one who believed I signed up.",
+  "source": "round2",
+  "topic": "solipsism",
+  "rating": 4
+ },
+ {
+  "sitting": "T2",
+  "n": 15,
+  "joke": "I asked a giraffe for relationship tips, but he just said romance is tough when you\u2019re always looking down on people\u2014guess he\u2019s just naturally condescending.",
+  "source": "round2",
+  "topic": "giraffes",
+  "rating": 1
+ },
+ {
+  "sitting": "T2",
+  "n": 16,
+  "joke": "Why don't skeletons fight each other? They don't have the guts.",
+  "source": "canon",
+  "topic": "skeletons",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 17,
+  "joke": "Fluid refuses constant flow.",
+  "source": "round3",
+  "topic": "non-Newtonian fluids",
+  "rating": 1
+ },
+ {
+  "sitting": "T2",
+  "n": 18,
+  "joke": "What do seagulls drive? A gull-f cart.",
+  "source": "round3",
+  "topic": "seagulls",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 19,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "canon",
+  "topic": "octopuses",
+  "rating": 3
+ },
+ {
+  "sitting": "T2",
+  "n": 20,
+  "joke": "Why did the garden hose break up with the sprinkler? Because it felt their relationship was always under too much pressure, and it just needed space to unwind.",
+  "source": "round2",
+  "topic": "garden hoses",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 21,
+  "joke": "What do you call a calendar that lost its days? Date-less.",
+  "source": "round3",
+  "topic": "calendars",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 22,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "canon",
+  "topic": "noodles",
+  "rating": 4
+ },
+ {
+  "sitting": "T2",
+  "n": 23,
+  "joke": "I told my printer it was running low on ink, and now it\u2019s just sitting there feeling blue\u2014turns out it was cyan-ically depressed.",
+  "source": "round2",
+  "topic": "printers",
+  "rating": 2
+ },
+ {
+  "sitting": "T2",
+  "n": 24,
+  "joke": "Why did the coffee file a police report? It got mugged.",
+  "source": "canon",
+  "topic": "coffee",
+  "rating": 3
+ },
+ {
+  "sitting": "TT5",
+  "n": 1,
+  "joke": "Why do non-Newtonian fluids make terrible employees? \n\nBecause the second you put them under pressure, they refuse to go with the flow.",
+  "source": "gemini-3.1-pro",
+  "topic": "non-Newtonian fluids",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 2,
+  "joke": "Why did the Fortnite player bring wood, brick, and metal to the comedy club?\n\nBecause he didn't want to run out of material!",
+  "source": "gemini-3.1-pro",
+  "topic": "Tell me a dad joke about Fortnite",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 3,
+  "joke": "What's the difference between OpenAI and Anthropic? One's open, the other's Claude.",
+  "source": "OURS:r5",
+  "topic": "Tell me a dad joke comparing OpenAI and Anthropic",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 4,
+  "joke": "I bought a backyard trampoline that only works during the autumn... it really makes me miss the spring.",
+  "source": "gemini-3.5-flash",
+  "topic": "trampolines",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 5,
+  "joke": "I asked my dad whether he preferred Pepsi or Coke. He said, \"I can't really say \u2014 I've never been able to cola-rate the two.\"",
+  "source": "glm-5.2",
+  "topic": "Tell me a dad joke comparing Pepsi and Coke",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 6,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "CANON",
+  "topic": "-",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 7,
+  "joke": "Why did Moonshot's Kimi model look so much stronger than Google's Gemini this week? \n\nBecause Kimi was busy lifting open weights, while Google just dropped four percent of the Alphabet!",
+  "source": "gemini-3.1-pro",
+  "topic": "ai-model-wars",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 8,
+  "joke": "Why did the parking meter go to therapy? It had too many issues with feeling like people only spent time with it for the money.",
+  "source": "claude-opus-4.8",
+  "topic": "parking meters",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 9,
+  "joke": "Why did the garden hose apply for a job? It wanted to make some serious cash flow.",
+  "source": "claude-opus-4.8",
+  "topic": "garden hoses",
+  "rating": 3
+ },
+ {
+  "sitting": "TT5",
+  "n": 10,
+  "joke": "What do you call Kendrick Lamar when he visits the petting zoo? A Kendrick Llama.",
+  "source": "glm-5.2",
+  "topic": "Tell me a dad joke about Kendrick Lamar",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 11,
+  "joke": "I asked the bakery-turned-wine-bar what it wanted to be, and it said \"swokey by day, swalty by night\" \u2014 honestly, it just couldn't make up its bread.",
+  "source": "claude-opus-4.8",
+  "topic": "flavor-mashups",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 12,
+  "joke": "Why did the escalator get fired from its job as a life coach? It kept telling people they could rise to the top without taking a single step.",
+  "source": "kimi-k3",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "TT5",
+  "n": 13,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "CANON",
+  "topic": "-",
+  "rating": 5
+ },
+ {
+  "sitting": "TT5",
+  "n": 14,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "CANON",
+  "topic": "-",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 15,
+  "joke": "I ordered swokey broccolini at a caf\u00e9 that becomes a wine bar\u2014the waiter called it their \u201cseasonal identity crisp.\u201d",
+  "source": "gpt-5.6-sol",
+  "topic": "flavor-mashups",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 16,
+  "joke": "What's the difference between Minecraft and Roblox? In Minecraft, my kid mines for diamonds \u2014 in Roblox, he mines my wallet for Robux.",
+  "source": "kimi-k3",
+  "topic": "Tell me a dad joke comparing Roblox and MineCraft",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 17,
+  "joke": "Why did the flamingo become a referee? It was already great at making pink calls.",
+  "source": "gpt-5.6-sol",
+  "topic": "flamingos",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 18,
+  "joke": "Why did the avocado break up with the lime? It just needed some guac alone.",
+  "source": "OURS:r4",
+  "topic": "avocados",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 19,
+  "joke": "What do you call a safe, family-friendly pocket harp? \n\nA harmless-onica.",
+  "source": "gemini-3.5-flash",
+  "topic": "harmonicas",
+  "rating": 3
+ },
+ {
+  "sitting": "TT5",
+  "n": 20,
+  "joke": "Why did the tectonic plate quit dating? Every relationship exposed another fault.",
+  "source": "gpt-5.6-sol",
+  "topic": "plate tectonics",
+  "rating": 4
+ },
+ {
+  "sitting": "TT5",
+  "n": 21,
+  "joke": "Why did the mailbox get promoted? It always delivered under pressure.",
+  "source": "gpt-5.6-terra",
+  "topic": "mailboxes",
+  "rating": 2
+ },
+ {
+  "sitting": "TT5",
+  "n": 22,
+  "joke": "What do you call a crow that holds your money until the deal closes? An es-crow!",
+  "source": "kimi-k3",
+  "topic": "escrow accounts",
+  "rating": 3
+ },
+ {
+  "sitting": "TT5",
+  "n": 23,
+  "joke": "I'm just here to guac and roll.",
+  "source": "OURS:r5",
+  "topic": "avocados",
+  "rating": 1
+ },
+ {
+  "sitting": "TT5",
+  "n": 24,
+  "joke": "My mailbox started meditating\u2014it needed help letting go of its post tension.",
+  "source": "gpt-5.6-sol",
+  "topic": "mailboxes",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 1,
+  "joke": "My giraffe started a podcast\u2014it's long-form content.",
+  "source": "R6",
+  "topic": "giraffes",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 2,
+  "joke": "I got a silent printer. It makes no impression.",
+  "source": "R6",
+  "topic": "printers",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 3,
+  "joke": "I bought an escalator. It was a step up.",
+  "source": "R6",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 4,
+  "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 5,
+  "joke": "Giraffes are terrible at hide and seek \u2014 they're always spotted.",
+  "source": "r5",
+  "topic": "giraffes",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 6,
+  "joke": "My calendar got fired\u2014it took too many days off.",
+  "source": "R6",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 7,
+  "joke": "I'd tell you a printer joke, but I'm out of ink.",
+  "source": "r5",
+  "topic": "printers",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 8,
+  "joke": "Why did the coffee file a police report? It got mugged.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 9,
+  "joke": "Seagulls don't need GPS \u2014 they just wing it.",
+  "source": "r5",
+  "topic": "seagulls",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 10,
+  "joke": "My router took up gardening to improve its roots.",
+  "source": "R6",
+  "topic": "wifi routers",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 11,
+  "joke": "Why did the coffee file a report? It got mugged.",
+  "source": "R6",
+  "topic": "coffee",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 12,
+  "joke": "Avocados always know how to guac and roll.",
+  "source": "r5",
+  "topic": "avocados",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 13,
+  "joke": "I lost my calendar\u2014now my days are numbered!",
+  "source": "r5",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 14,
+  "joke": "I don't trust escalators \u2014 they're always up to something.",
+  "source": "r5",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 15,
+  "joke": "I bought an avocado clock. It was guac-ward.",
+  "source": "R6",
+  "topic": "avocados",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 16,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 17,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 18,
+  "joke": "Routers always do well at networking events.",
+  "source": "r5",
+  "topic": "wifi routers",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 19,
+  "joke": "Seagulls are terrible at hide and seek\u2014they always wing it.",
+  "source": "R6",
+  "topic": "seagulls",
+  "rating": 3
+ },
+ {
+  "sitting": "TT6",
+  "n": 20,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 21,
+  "joke": "I told my coffee a joke, but it went right through the filter.",
+  "source": "r5",
+  "topic": "coffee",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 22,
+  "joke": "I only know 25 letters of the alphabet. I don't know y.",
+  "source": "CANON",
+  "topic": "\u2014",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 23,
+  "joke": "Octopuses are terrible at keeping secrets \u2014 they always spill the ink.",
+  "source": "r5",
+  "topic": "octopuses",
+  "rating": 4
+ },
+ {
+  "sitting": "TT6",
+  "n": 24,
+  "joke": "Octopuses don't skip arm day\u2014they live it.",
+  "source": "R6",
+  "topic": "octopuses",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 1,
+  "joke": "Why'd the mailbox fail? Poor address.",
+  "source": "round3",
+  "topic": "mailboxes",
+  "rating": 1
+ },
+ {
+  "sitting": "T3",
+  "n": 2,
+  "joke": "How do routers stay cool? Net ventilation.",
+  "source": "round3",
+  "topic": "wifi routers",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 3,
+  "joke": "Giraffes never argue \u2014 they just keep things neck-level.",
+  "source": "round4",
+  "topic": "giraffes",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 4,
+  "joke": "Seagulls never pay for beach parking \u2014 they always wing it.",
+  "source": "round4",
+  "topic": "seagulls",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 5,
+  "joke": "What do you call a sad mattress? A downer bed.",
+  "source": "round3",
+  "topic": "mattresses",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 6,
+  "joke": "What do you call an avocado that won? A guac star.",
+  "source": "round3",
+  "topic": "avocados",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 7,
+  "joke": "Solipsism? I guess I'm just self-centered.",
+  "source": "round4",
+  "topic": "solipsism",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 8,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "canon",
+  "topic": "noodles",
+  "rating": 4
+ },
+ {
+  "sitting": "T3",
+  "n": 9,
+  "joke": "What do salvage law buoys wear? Life vests.",
+  "source": "round3",
+  "topic": "maritime salvage law",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 10,
+  "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+  "source": "canon",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 11,
+  "joke": "Why did the escalator apply for a promotion? Because it was always stepping up!",
+  "source": "round4",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 12,
+  "joke": "I tried to join a solipsism club, but they said I was the only one who'd show up.",
+  "source": "round4",
+  "topic": "solipsism",
+  "rating": 4
+ },
+ {
+  "sitting": "T3",
+  "n": 13,
+  "joke": "What do you call a seagull that loves arithmetic? A multi-gull-plier.",
+  "source": "round4",
+  "topic": "seagulls",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 14,
+  "joke": "Why did the coffee file a police report? It got mugged.",
+  "source": "canon",
+  "topic": "coffee",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 15,
+  "joke": "What do you call a mattress with a PhD? A box-spring scholar.",
+  "source": "round4",
+  "topic": "mattresses",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 16,
+  "joke": "Why don't skeletons fight each other? They don't have the guts.",
+  "source": "canon",
+  "topic": "skeletons",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 17,
+  "joke": "What do actuaries call life tables? Mortality boards.",
+  "source": "round3",
+  "topic": "actuarial life tables",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 18,
+  "joke": "What do giraffes wear? High-neck sweaters.",
+  "source": "round3",
+  "topic": "giraffes",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 19,
+  "joke": "What do you call a twisted garden hose? A knot-ical plant.",
+  "source": "round3",
+  "topic": "garden hoses",
+  "rating": 2
+ },
+ {
+  "sitting": "T3",
+  "n": 20,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "canon",
+  "topic": "books",
+  "rating": 4
+ },
+ {
+  "sitting": "T3",
+  "n": 21,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "canon",
+  "topic": "octopuses",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 22,
+  "joke": "I tried to mail a giraffe a letter, but the postage was through the roof.",
+  "source": "round4",
+  "topic": "giraffes",
+  "rating": 3
+ },
+ {
+  "sitting": "T3",
+  "n": 23,
+  "joke": "What do you call an avocado that tells lies? A guaca-faker.",
+  "source": "round4",
+  "topic": "avocados",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 1,
+  "joke": "I have a fear of escalators\u2014it's an escalating problem.",
+  "source": "round5",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 2,
+  "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+  "source": "canon",
+  "topic": "octopuses",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 3,
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "source": "canon",
+  "topic": "books",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 4,
+  "joke": "I was going to joke about maritime salvage law, but I'm all at sea.",
+  "source": "round5",
+  "topic": "maritime salvage law",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 5,
+  "joke": "I tried to join a solipsism club, but they said I was the only one who'd show up.",
+  "source": "round4",
+  "topic": "solipsism",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 6,
+  "joke": "Mattresses make a living just by lying around.",
+  "source": "round5",
+  "topic": "mattresses",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 7,
+  "joke": "Why did the escalator apply for a promotion? Because it was always stepping up!",
+  "source": "round4",
+  "topic": "escalators",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 8,
+  "joke": "My router and I have a really strong connection.",
+  "source": "round5",
+  "topic": "wifi routers",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 9,
+  "joke": "Why do seagulls fly over the ocean? Because if they flew over the bay, they'd be bagels.",
+  "source": "round5",
+  "topic": "seagulls",
+  "rating": 4
+ },
+ {
+  "sitting": "T4",
+  "n": 10,
+  "joke": "Seagulls never pay for beach parking \u2014 they always wing it.",
+  "source": "round4",
+  "topic": "seagulls",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 11,
+  "joke": "What do you call a seagull that loves arithmetic? A multi-gull-plier.",
+  "source": "round4",
+  "topic": "seagulls",
+  "rating": 1
+ },
+ {
+  "sitting": "T4",
+  "n": 12,
+  "joke": "What do you call a fake noodle? An impasta.",
+  "source": "canon",
+  "topic": "noodles",
+  "rating": 4
+ },
+ {
+  "sitting": "T4",
+  "n": 13,
+  "joke": "Why did the coffee file a police report? It got mugged.",
+  "source": "canon",
+  "topic": "coffee",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 14,
+  "joke": "I'd tell you a solipsism joke, but you're not real.",
+  "source": "round5",
+  "topic": "solipsism",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 15,
+  "joke": "Solipsism? I guess I'm just self-centered.",
+  "source": "round4",
+  "topic": "solipsism",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 16,
+  "joke": "WiFi routers are great listeners\u2014they always pick up on signals.",
+  "source": "round5",
+  "topic": "wifi routers",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 17,
+  "joke": "Why don't skeletons fight each other? They don't have the guts.",
+  "source": "canon",
+  "topic": "skeletons",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 18,
+  "joke": "My router started therapy\u2014too many connection issues.",
+  "source": "round4",
+  "topic": "wifi routers",
+  "rating": 4
+ },
+ {
+  "sitting": "T4",
+  "n": 19,
+  "joke": "What do you call a mattress with a PhD? A box-spring scholar.",
+  "source": "round4",
+  "topic": "mattresses",
+  "rating": 1
+ },
+ {
+  "sitting": "T4",
+  "n": 20,
+  "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+  "source": "canon",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 21,
+  "joke": "My mailbox is on a diet\u2014it only accepts letters.",
+  "source": "round5",
+  "topic": "mailboxes",
+  "rating": 1
+ },
+ {
+  "sitting": "T4",
+  "n": 22,
+  "joke": "Solipsism? I think it's all in my head.",
+  "source": "round5",
+  "topic": "solipsism",
+  "rating": 2
+ },
+ {
+  "sitting": "T4",
+  "n": 23,
+  "joke": "I threw my calendar out the window \u2014 I needed to see if time really flies.",
+  "source": "round4",
+  "topic": "calendars",
+  "rating": 3
+ },
+ {
+  "sitting": "T4",
+  "n": 24,
+  "joke": "I tried to write a poem about avocados, but it was just pitiful.",
+  "source": "round4",
+  "topic": "avocados",
+  "rating": 3
+ }
+]

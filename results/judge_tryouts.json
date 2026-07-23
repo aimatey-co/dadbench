@@ -1,0 +1,62 @@
+[
+  {
+    "name": "gpt-oss-120b (incumbent)",
+    "model": "openai/gpt-oss-120b",
+    "adam_rho": 0.4101363198945902,
+    "probes": "7/7",
+    "order": "4/4",
+    "latency_s": 18.140736726614143,
+    "errors": 0,
+    "n_scored": 48
+  },
+  {
+    "name": "deepseek-v4-flash",
+    "model": "deepseek/deepseek-v4-flash",
+    "adam_rho": 0.12437554967090923,
+    "probes": "7/7",
+    "order": "3/4",
+    "latency_s": 12.794968953499428,
+    "errors": 0,
+    "n_scored": 48
+  },
+  {
+    "name": "mimo-v2.5",
+    "model": "xiaomi/mimo-v2.5-pro",
+    "adam_rho": 0.5145330581954045,
+    "probes": "7/7",
+    "order": "4/4",
+    "latency_s": 32.90654176932115,
+    "errors": 0,
+    "n_scored": 48
+  },
+  {
+    "name": "gemma-4-31b",
+    "model": "google/gemma-4-31b-it",
+    "adam_rho": 0.6361776835802041,
+    "probes": "7/7",
+    "order": "3/4",
+    "latency_s": 10.501674982217642,
+    "errors": 0,
+    "n_scored": 48
+  },
+  {
+    "name": "hy3 (free)",
+    "model": "tencent/hy3:free",
+    "adam_rho": 0.46097220196482935,
+    "probes": "6/7",
+    "order": "4/4",
+    "latency_s": 3.4418438031123233,
+    "errors": 0,
+    "n_scored": 48
+  },
+  {
+    "name": "nemotron-3-ultra (free)",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "adam_rho": 0.5627585156317058,
+    "probes": "6/7",
+    "order": "4/4",
+    "latency_s": 7.338396347486055,
+    "errors": 0,
+    "n_scored": 48
+  }
+]

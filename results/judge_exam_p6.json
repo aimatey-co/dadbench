@@ -1,0 +1,72 @@
+{
+ "claude-sonnet-5 (inc)": {
+  "model": "anthropic/claude-sonnet-5",
+  "n": 101,
+  "overall": 0.406,
+  "ours": 0.438,
+  "frontier": 0.379
+ },
+ "gpt-5.6-luna (inc)": {
+  "model": "openai/gpt-5.6-luna-pro",
+  "n": 101,
+  "overall": 0.444,
+  "ours": 0.418,
+  "frontier": 0.48
+ },
+ "claude-haiku-4.5": {
+  "model": "anthropic/claude-haiku-4.5",
+  "n": 101,
+  "overall": 0.266,
+  "ours": 0.134,
+  "frontier": 0.522
+ },
+ "gpt-5.4-mini": {
+  "model": "openai/gpt-5.4-mini",
+  "n": 101,
+  "overall": 0.461,
+  "ours": 0.395,
+  "frontier": 0.592
+ },
+ "nemotron-3-ultra": {
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "n": 101,
+  "overall": 0.418,
+  "ours": 0.349,
+  "frontier": 0.573
+ },
+ "mimo-v2.5": {
+  "model": "xiaomi/mimo-v2.5-pro",
+  "n": 101,
+  "overall": 0.419,
+  "ours": 0.37,
+  "frontier": 0.535
+ },
+ "kimi-k2.6": {
+  "model": "moonshotai/kimi-k2.6",
+  "n": 36,
+  "overall": 0.551,
+  "ours": 0.428,
+  "frontier": 0.194
+ },
+ "muse-spark-1.1": {
+  "model": "meta/muse-spark-1.1",
+  "n": 89,
+  "overall": 0.57,
+  "ours": 0.584,
+  "frontier": 0.571
+ },
+ "deepseek-v4-flash (ctl)": {
+  "model": "deepseek/deepseek-v4-flash",
+  "n": 101,
+  "overall": 0.141,
+  "ours": 0.066,
+  "frontier": 0.36
+ },
+ "gemma-4-31b (REF)": {
+  "model": "google/gemma-4-31b-it",
+  "n": 101,
+  "overall": 0.516,
+  "ours": 0.597,
+  "frontier": 0.337
+ }
+}

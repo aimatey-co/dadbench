@@ -1,0 +1,460 @@
+{
+  "overall": [
+    {
+      "model": "gemini-3.1-pro",
+      "score": 0.629,
+      "per": {
+        "Topics \u00b7 original": 0.651,
+        "Topics \u00b7 fresh": 0.545,
+        "Culture": 0.633,
+        "Comparison": 0.704,
+        "Context": 0.615
+      },
+      "ours": false
+    },
+    {
+      "model": "kimi-k3",
+      "score": 0.58,
+      "per": {
+        "Topics \u00b7 original": 0.589,
+        "Topics \u00b7 fresh": 0.577,
+        "Culture": 0.686,
+        "Comparison": 0.53,
+        "Context": 0.517
+      },
+      "ours": false
+    },
+    {
+      "model": "glm-5.2",
+      "score": 0.535,
+      "per": {
+        "Topics \u00b7 original": 0.533,
+        "Topics \u00b7 fresh": 0.565,
+        "Culture": 0.524,
+        "Comparison": 0.507,
+        "Context": 0.545
+      },
+      "ours": false
+    },
+    {
+      "model": "OURS:r5",
+      "score": 0.529,
+      "per": {
+        "Topics \u00b7 original": 0.613,
+        "Topics \u00b7 fresh": 0.526,
+        "Culture": 0.427,
+        "Comparison": 0.533,
+        "Context": 0.545
+      },
+      "ours": true
+    },
+    {
+      "model": "claude-fable-5",
+      "score": 0.515,
+      "per": {
+        "Topics \u00b7 original": 0.484,
+        "Topics \u00b7 fresh": 0.442,
+        "Culture": 0.58,
+        "Comparison": 0.535,
+        "Context": 0.532
+      },
+      "ours": false
+    },
+    {
+      "model": "OURS:r4",
+      "score": 0.475,
+      "per": {
+        "Topics \u00b7 original": 0.474,
+        "Topics \u00b7 fresh": 0.461,
+        "Culture": 0.414,
+        "Comparison": 0.547,
+        "Context": 0.479
+      },
+      "ours": true
+    },
+    {
+      "model": "grok-4.5",
+      "score": 0.462,
+      "per": {
+        "Topics \u00b7 original": 0.533,
+        "Topics \u00b7 fresh": 0.518,
+        "Culture": 0.588,
+        "Comparison": 0.369,
+        "Context": 0.304
+      },
+      "ours": false
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "score": 0.453,
+      "per": {
+        "Topics \u00b7 original": 0.305,
+        "Topics \u00b7 fresh": 0.506,
+        "Culture": 0.507,
+        "Comparison": 0.484,
+        "Context": 0.462
+      },
+      "ours": false
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "score": 0.382,
+      "per": {
+        "Topics \u00b7 original": 0.348,
+        "Topics \u00b7 fresh": 0.351,
+        "Culture": 0.419,
+        "Comparison": 0.34,
+        "Context": 0.454
+      },
+      "ours": false
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "score": 0.361,
+      "per": {
+        "Topics \u00b7 original": 0.421,
+        "Topics \u00b7 fresh": 0.401,
+        "Culture": 0.279,
+        "Comparison": 0.321,
+        "Context": 0.383
+      },
+      "ours": false
+    },
+    {
+      "model": "claude-opus-4.8",
+      "score": 0.317,
+      "per": {
+        "Topics \u00b7 original": 0.347,
+        "Topics \u00b7 fresh": 0.286,
+        "Culture": 0.289,
+        "Comparison": 0.31,
+        "Context": 0.353
+      },
+      "ours": false
+    },
+    {
+      "model": "inkling-base",
+      "score": 0.202,
+      "per": {
+        "Topics \u00b7 original": 0.294,
+        "Topics \u00b7 fresh": 0.285,
+        "Culture": 0.281,
+        "Comparison": 0.089,
+        "Context": 0.062
+      },
+      "ours": false
+    }
+  ],
+  "categories": {
+    "Topics \u00b7 original": [
+      {
+        "model": "gemini-3.1-pro",
+        "score": 0.651,
+        "ours": false
+      },
+      {
+        "model": "OURS:r5",
+        "score": 0.613,
+        "ours": true
+      },
+      {
+        "model": "kimi-k3",
+        "score": 0.589,
+        "ours": false
+      },
+      {
+        "model": "glm-5.2",
+        "score": 0.533,
+        "ours": false
+      },
+      {
+        "model": "grok-4.5",
+        "score": 0.533,
+        "ours": false
+      },
+      {
+        "model": "claude-fable-5",
+        "score": 0.484,
+        "ours": false
+      },
+      {
+        "model": "OURS:r4",
+        "score": 0.474,
+        "ours": true
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "score": 0.421,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "score": 0.348,
+        "ours": false
+      },
+      {
+        "model": "claude-opus-4.8",
+        "score": 0.347,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "score": 0.305,
+        "ours": false
+      },
+      {
+        "model": "inkling-base",
+        "score": 0.294,
+        "ours": false
+      }
+    ],
+    "Topics \u00b7 fresh": [
+      {
+        "model": "kimi-k3",
+        "score": 0.577,
+        "ours": false
+      },
+      {
+        "model": "glm-5.2",
+        "score": 0.565,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.1-pro",
+        "score": 0.545,
+        "ours": false
+      },
+      {
+        "model": "OURS:r5",
+        "score": 0.526,
+        "ours": true
+      },
+      {
+        "model": "grok-4.5",
+        "score": 0.518,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "score": 0.506,
+        "ours": false
+      },
+      {
+        "model": "OURS:r4",
+        "score": 0.461,
+        "ours": true
+      },
+      {
+        "model": "claude-fable-5",
+        "score": 0.442,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "score": 0.401,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "score": 0.351,
+        "ours": false
+      },
+      {
+        "model": "claude-opus-4.8",
+        "score": 0.286,
+        "ours": false
+      },
+      {
+        "model": "inkling-base",
+        "score": 0.285,
+        "ours": false
+      }
+    ],
+    "Culture": [
+      {
+        "model": "kimi-k3",
+        "score": 0.686,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.1-pro",
+        "score": 0.633,
+        "ours": false
+      },
+      {
+        "model": "grok-4.5",
+        "score": 0.588,
+        "ours": false
+      },
+      {
+        "model": "claude-fable-5",
+        "score": 0.58,
+        "ours": false
+      },
+      {
+        "model": "glm-5.2",
+        "score": 0.524,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "score": 0.507,
+        "ours": false
+      },
+      {
+        "model": "OURS:r5",
+        "score": 0.427,
+        "ours": true
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "score": 0.419,
+        "ours": false
+      },
+      {
+        "model": "OURS:r4",
+        "score": 0.414,
+        "ours": true
+      },
+      {
+        "model": "claude-opus-4.8",
+        "score": 0.289,
+        "ours": false
+      },
+      {
+        "model": "inkling-base",
+        "score": 0.281,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "score": 0.279,
+        "ours": false
+      }
+    ],
+    "Comparison": [
+      {
+        "model": "gemini-3.1-pro",
+        "score": 0.704,
+        "ours": false
+      },
+      {
+        "model": "OURS:r4",
+        "score": 0.547,
+        "ours": true
+      },
+      {
+        "model": "claude-fable-5",
+        "score": 0.535,
+        "ours": false
+      },
+      {
+        "model": "OURS:r5",
+        "score": 0.533,
+        "ours": true
+      },
+      {
+        "model": "kimi-k3",
+        "score": 0.53,
+        "ours": false
+      },
+      {
+        "model": "glm-5.2",
+        "score": 0.507,
+        "ours": false
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "score": 0.484,
+        "ours": false
+      },
+      {
+        "model": "grok-4.5",
+        "score": 0.369,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "score": 0.34,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "score": 0.321,
+        "ours": false
+      },
+      {
+        "model": "claude-opus-4.8",
+        "score": 0.31,
+        "ours": false
+      },
+      {
+        "model": "inkling-base",
+        "score": 0.089,
+        "ours": false
+      }
+    ],
+    "Context": [
+      {
+        "model": "gemini-3.1-pro",
+        "score": 0.615,
+        "ours": false
+      },
+      {
+        "model": "glm-5.2",
+        "score": 0.545,
+        "ours": false
+      },
+      {
+        "model": "OURS:r5",
+        "score": 0.545,
+        "ours": true
+      },
+      {
+        "model": "claude-fable-5",
+        "score": 0.532,
+        "ours": false
+      },
+      {
+        "model": "kimi-k3",
+        "score": 0.517,
+        "ours": false
+      },
+      {
+        "model": "OURS:r4",
+        "score": 0.479,
+        "ours": true
+      },
+      {
+        "model": "gemini-3.5-flash",
+        "score": 0.462,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-sol",
+        "score": 0.454,
+        "ours": false
+      },
+      {
+        "model": "gpt-5.6-terra",
+        "score": 0.383,
+        "ours": false
+      },
+      {
+        "model": "claude-opus-4.8",
+        "score": 0.353,
+        "ours": false
+      },
+      {
+        "model": "grok-4.5",
+        "score": 0.304,
+        "ours": false
+      },
+      {
+        "model": "inkling-base",
+        "score": 0.062,
+        "ours": false
+      }
+    ]
+  }
+}

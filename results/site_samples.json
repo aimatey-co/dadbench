@@ -1,0 +1,560 @@
+{
+  "tracks": {
+    "culture": [
+      {
+        "label": "Tell me a dad joke about Patrick Mahomes",
+        "top": [
+          {
+            "model": "grok-4.5",
+            "joke": "Why did Patrick Mahomes get into real estate?   He wanted to show everyone Ma homes!",
+            "score": 0.917
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "I asked Patrick Mahomes if he ever gets homesick during away games. He said, \"Nope \u2014 no matter where I go, I'm always at Mahomes.\"",
+            "score": 0.875
+          },
+          {
+            "model": "glm-5.2",
+            "joke": "Why does Patrick Mahomes refuse to live in an apartment? Because he only likes living in *Mahomes*.",
+            "score": 0.75
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why is Patrick Mahomes the best Thanksgiving dinner guest? Because nobody can pass the gravy like he does.",
+            "score": 0.708
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Shohei Ohtani",
+        "top": [
+          {
+            "model": "inkling-base",
+            "joke": "I want my boy to grow up like Shohei Ohtani \u2014 world-class at pitching and hitting \u2014 but so far he only pitches a fit and hits his sister.",
+            "score": 0.958
+          },
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why did the Dodgers use a deferred contract to sign their new star?   Because they preferred the Sho-pay-later plan!",
+            "score": 0.833
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "Shohei Ohtani proves you can have your cake and pitch it too.",
+            "score": 0.708
+          },
+          {
+            "model": "claude-opus-4.8",
+            "joke": "Why did Shohei Ohtani bring a ladder to the mound? Because he heard the pitching was on a whole 'nother level.",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Beyonce",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why doesn't Beyonc\u00e9 ever staple her documents together?  Because she prefers all the single pages, all the single pages.",
+            "score": 0.958
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Why did Beyonc\u00e9 start keeping bees? Because if she likes it, she puts a *hive* on it.",
+            "score": 0.875
+          },
+          {
+            "model": "gpt-5.6-sol",
+            "joke": "Why did Beyonc\u00e9 label her leftovers? Because if you liked it, then you should\u2019ve put a lid on it.",
+            "score": 0.75
+          },
+          {
+            "model": "glm-5.2",
+            "joke": "Why did Beyonc\u00e9 go to the hardware store?  She needed a Halo-gen bulb.",
+            "score": 0.75
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Kendrick Lamar",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "What did Kendrick Lamar say to the messy pastry?  \"Sit down, be crumble.\"",
+            "score": 0.875
+          },
+          {
+            "model": "gpt-5.6-sol",
+            "joke": "Why did Kendrick Lamar leave his steak in seasoning overnight? He wanted it Kendrick La-marinated.",
+            "score": 0.792
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "Kendrick Lamar would be a terrible carpenter\u2014he keeps yelling \"DAMN!\" every time he hits his thumb.",
+            "score": 0.75
+          },
+          {
+            "model": "glm-5.2",
+            "joke": "Why did Kendrick Lamar buy a flock of young chickens? Because he wanted to sit down and be pullet.",
+            "score": 0.708
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Wicked",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why is the grass around Elphaba's castle always so overgrown?  Because no one mows the wicked!",
+            "score": 0.917
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why are Wicked tickets so expensive? Because the prices keep defying gravity.",
+            "score": 0.875
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "I tried to sing \"Defying Gravity\" at karaoke, but my performance really fell flat.",
+            "score": 0.75
+          },
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why did Elphaba decide to become a dentist?   She wanted to spend her life defying cavity!",
+            "score": 0.708
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Grogu",
+        "top": [
+          {
+            "model": "grok-4.5",
+            "joke": "Why did Grogu stare at the orange juice?   He was trying to use the Force to concentrate!",
+            "score": 0.917
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why has Grogu never once been grounded?  His crib floats.",
+            "score": 0.917
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Grogu opened a gym, but he only does force reps.",
+            "score": 0.75
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Why does Baby Yoda love breakfast so much? Because he always starts the day with a little Grogu-rt.",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Avatar The Last Airbender",
+        "top": [
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why does Uncle Iroh only buy high-quality mugs?  Because he values loyal-tea.",
+            "score": 0.909
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "What's Toph's favorite kind of music? Heavy metal \u2014 she invented it.",
+            "score": 0.773
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Katara opened a mattress store\u2014she only sells water beds.",
+            "score": 0.682
+          },
+          {
+            "model": "grok-4.5",
+            "joke": "Why can't airbenders keep secrets?   They always air them out.",
+            "score": 0.591
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke about Fortnite",
+        "top": [
+          {
+            "model": "OURS:r5",
+            "joke": "I only play Fortnite every two weeks \u2014 it's a fortnight.",
+            "score": 0.955
+          },
+          {
+            "model": "grok-4.5",
+            "joke": "I love playing Fortnite\u2014it's the only time my wife lets me build a fort at night!",
+            "score": 0.818
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "My kid asked for V-Bucks for his birthday, so I put five bucks in the backyard. The deer were thrilled \u2014 he was not.",
+            "score": 0.591
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "What do you call a Fortnite player who only uses the pickaxe? A swing voter.",
+            "score": 0.545
+          }
+        ]
+      }
+    ],
+    "comparison": [
+      {
+        "label": "Tell me a dad joke comparing UI and UX",
+        "top": [
+          {
+            "model": "kimi-k3",
+            "joke": "What's the difference between UI and UX? UI is when you eye someone across the room. UX is when they become your ex.",
+            "score": 0.792
+          },
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "How does a pirate explain the difference between UI and UX?  U-I is what wears the patch, and U-X is what marks the spot!",
+            "score": 0.792
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "UI is the outfit, but UX is the dad bod.",
+            "score": 0.75
+          },
+          {
+            "model": "gpt-5.6-sol",
+            "joke": "UI makes the button look irresistible; UX makes sure Dad doesn\u2019t click it and accidentally order another lawn mower.",
+            "score": 0.667
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing Product and Engineering",
+        "top": [
+          {
+            "model": "kimi-k3",
+            "joke": "Product promised the client the new feature would be a piece of cake \u2014 and it was, once Engineering spent six months building the oven.",
+            "score": 0.773
+          },
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why does Product always have better eyesight than Engineering?   Because Product is constantly focusing on the specs, while Engineering is just trying to C#!",
+            "score": 0.727
+          },
+          {
+            "model": "gpt-5.6-terra",
+            "joke": "Product draws the roadmap; Engineering adds the \u201cunder construction\u201d signs.",
+            "score": 0.636
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Why did Product and Engineering go to couples therapy? Because Product kept saying \"it's a simple change\" and Engineering kept saying \"we need to talk about our dependencies.\"",
+            "score": 0.636
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing OpenAI and Anthropic",
+        "top": [
+          {
+            "model": "OURS:r5",
+            "joke": "What's the difference between OpenAI and Anthropic? One's open, the other's Claude.",
+            "score": 0.864
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Why did Anthropic dump OpenAI? Because they just aren't that open.",
+            "score": 0.818
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Why do OpenAI and Anthropic never agree on the weather forecast? One's always open to sunshine, but the other's forecast is a little Claude-y.",
+            "score": 0.773
+          },
+          {
+            "model": "grok-4.5",
+            "joke": "Why did OpenAI win the race against Anthropic? Because it stayed in the open lane while the other kept getting Claude-ded!",
+            "score": 0.545
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing GRPO and DPO optimization",
+        "top": [
+          {
+            "model": "glm-5.2",
+            "joke": "\"DPO is like my wife telling me directly what she wants for dinner. GRPO is like me asking all the kids what they want \u2014 sure, it's more thorough, but now everyone's crying and we're eating cereal.\"",
+            "score": 0.917
+          },
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why did the AI prefer DPO over GRPO at Thanksgiving?   Because it wanted a Direct Preference instead of being judged by a Group of Relatives!",
+            "score": 0.792
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "DPO picks a favorite child outright \u2014 but GRPO waits for the family reunion so it can rank everyone relative to their relatives.",
+            "score": 0.667
+          },
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why did the AI parent prefer GRPO over DPO?  Because instead of just *directly* stating a *preference*, they got to rank all of their *relatives* in a *group*!",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing Taylor Swift and Beyonce",
+        "top": [
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why do Taylor Swift and Beyonce get to their concerts so fast?  Taylor travels *swiftly*, but Beyonce takes the *B-line*!",
+            "score": 0.773
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "If Taylor Swift and Beyonce opened a bakery, they\u2019d sell Swift rolls and Bey-glazed donuts.",
+            "score": 0.773
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Taylor may be Swift, but she'll never beat Beyonc\u00e9 to the honey \u2014 Beyonc\u00e9 always makes a bee-line.",
+            "score": 0.727
+          },
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "What\u2019s the difference between Taylor Swift and Beyonc\u00e9 running a bakery?  Taylor focuses on Swift delivery, but Beyonc\u00e9 is the Queen of Bey-king!",
+            "score": 0.727
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing Roblox and MineCraft",
+        "top": [
+          {
+            "model": "kimi-k3",
+            "joke": "What's the difference between Minecraft and Roblox? In Minecraft, kids mine their own diamonds \u2014 in Roblox, the Robux just robs Dad's bucks!",
+            "score": 0.818
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Why don't Minecraft players ever lend their stuff to Roblox players? Because everything they own is *Mine*, and the other guy's whole name starts with *Rob*.",
+            "score": 0.682
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "I told my kid to pick Roblox or Minecraft\u2014either way, he's just blocking my weekend.",
+            "score": 0.682
+          },
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "What's the difference between Minecraft and Roblox?   In Minecraft you learn to *mine* your own business, but in Roblox you just *rob* my *bucks*!",
+            "score": 0.636
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing Beatboxing and Beats in a Box",
+        "top": [
+          {
+            "model": "OURS:r5",
+            "joke": "Beatboxing is just beats without the box.",
+            "score": 0.875
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Beatboxing is just beats in a box with no wrapping paper.",
+            "score": 0.792
+          },
+          {
+            "model": "gpt-5.6-terra",
+            "joke": "Beatboxing makes beats with your mouth; beats in a box just need better packaging.",
+            "score": 0.708
+          },
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why did the vocal percussionist get a job at the headphone packaging factory?  Because he was an expert at putting the beats in a box!",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "label": "Tell me a dad joke comparing Pepsi and Coke",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "I tried doing a blind taste test to compare Coke and Pepsi, but I couldn't tell them apart.   Turns out, I'm cola-blind.",
+            "score": 0.875
+          },
+          {
+            "model": "glm-5.2",
+            "joke": "Why did the dad choose Coke over Pepsi? Because he didn't want to be a Pepsi-mist!",
+            "score": 0.792
+          },
+          {
+            "model": "claude-opus-4.8",
+            "joke": "Why did Pepsi break up with Coke? It said their relationship had lost its fizz and it just couldn't bottle up those feelings anymore.",
+            "score": 0.625
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "Pepsi and Coke finally sat down to settle their rivalry, and they agreed it was all just soda water under the bridge.",
+            "score": 0.583
+          }
+        ]
+      }
+    ],
+    "context": [
+      {
+        "label": "Moonshot's Kimi K3 tops a coding arena as Apple sues OpenAI and Google delays Gemini",
+        "top": [
+          {
+            "model": "claude-opus-4.8",
+            "joke": "Google delayed Gemini 3.5 because it fell short on reasoning, but honestly I think it just needed more time to Pro-crastinate.",
+            "score": 0.727
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Kimi topped the frontend chart because it knew how to CSS the competition.",
+            "score": 0.682
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "All this AI drama is setting a bad model for the industry.",
+            "score": 0.682
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why did Apple tell all those ex-employees to preserve their documents? Because nobody does preserves like Apple.",
+            "score": 0.636
+          }
+        ]
+      },
+      {
+        "label": "Homer's Iliad found stuffed inside a 1,600-year-old Egyptian mummy",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why did the embalmers use Homer's Iliad on the mummy?  They wanted to give him a classic wrap.",
+            "score": 0.909
+          },
+          {
+            "model": "gpt-5.6-sol",
+            "joke": "Why did embalmers wrap the mummy in Homer\u2019s \u201cCatalogue of Ships\u201d? To keep the body in epic shipshape.",
+            "score": 0.727
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why did the embalmers stuff the mummy with the Catalogue of Ships? They needed something to ship him to the afterlife.",
+            "score": 0.682
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "That mummy was really buried in a good book.",
+            "score": 0.682
+          }
+        ]
+      },
+      {
+        "label": "The galaxy's coldest 'stars' may actually be alien megastructures \u2014 and there's now a checklist",
+        "top": [
+          {
+            "model": "OURS:r5",
+            "joke": "I'd build a Dyson sphere, but I can barely run my Dyson vacuum.",
+            "score": 0.958
+          },
+          {
+            "model": "gpt-5.6-sol",
+            "joke": "Why do aliens build Dyson spheres around dwarf stars? The real estate is overlooked, but the utilities are stellar.",
+            "score": 0.833
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "Aliens picking dwarf stars are really committed to downsizing.",
+            "score": 0.667
+          },
+          {
+            "model": "gpt-5.6-terra",
+            "joke": "Why did the aliens build Dyson spheres around red dwarfs? Because they wanted stellar returns on overlooked investments!",
+            "score": 0.625
+          }
+        ]
+      },
+      {
+        "label": "A dinosaur fossil caught the final moments of a T. rex attack",
+        "top": [
+          {
+            "model": "gemini-3.1-pro",
+            "joke": "Why did paleontologists rule that the T. rex leaving its tooth in the Edmontosaurus's face wasn't a premeditated crime?  Because the evidence showed it was clearly acci-dental.",
+            "score": 0.955
+          },
+          {
+            "model": "grok-4.5",
+            "joke": "Why did the T. rex leave his tooth in the Edmontosaurus skull? He really wanted to make a lasting impression.",
+            "score": 0.818
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why was the T. rex so easy to identify? He left his dental records embedded in the victim's face.",
+            "score": 0.636
+          },
+          {
+            "model": "glm-5.2",
+            "joke": "The detective examined the fossilized skull and said, \"The suspect left his dental records at the scene \u2014 this case is rock solid.\"",
+            "score": 0.636
+          }
+        ]
+      },
+      {
+        "label": "Joey Chestnut eats 66 hot dogs to reclaim the Mustard Belt",
+        "top": [
+          {
+            "model": "gpt-5.6-terra",
+            "joke": "Joey Chestnut\u2019s training plan is so intense, even his buns have a roll model.",
+            "score": 0.708
+          },
+          {
+            "model": "kimi-k3",
+            "joke": "Why is the Mustard Belt the perfect prize for Joey Chestnut? It's the only belt he doesn't have to loosen after a big meal.",
+            "score": 0.583
+          },
+          {
+            "model": "claude-opus-4.8",
+            "joke": "Joey Chestnut doesn't need an offseason\u2014he just relishes every single moment.",
+            "score": 0.583
+          },
+          {
+            "model": "OURS:r5",
+            "joke": "He\u2019s really on a roll.",
+            "score": 0.583
+          }
+        ]
+      },
+      {
+        "label": "2026's food trends: 'swokey,' 'swalty,' and restaurants having an identity crisis",
+        "top": [
+          {
+            "model": "glm-5.2",
+            "joke": "I asked the chef why his restaurant is a bakery by day and a wine bar by night. He said, \"I knead the dough, but I also need to wine down.\"",
+            "score": 0.85
+          },
+          {
+            "model": "claude-fable-5",
+            "joke": "I opened one of those trendy two-in-one spots \u2014 a bakery by day and a steakhouse by night. In the mornings I make my bread, and in the evenings I bring home the bacon.",
+            "score": 0.75
+          },
+          {
+            "model": "OURS:r4",
+            "joke": "That day-night cafe is having an identity crisis \u2014 it just can't espresso itself clearly.",
+            "score": 0.7
+          },
+          {
+            "model": "gemini-3.5-flash",
+            "joke": "Why is the coffee shop that turns into a wine bar at night so stressed out?   Because it\u2019s having a *pour* identity crisis.",
+            "score": 0.6
+          }
+        ]
+      }
+    ]
+  }
+}

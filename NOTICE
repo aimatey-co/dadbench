@@ -1,0 +1,19 @@
+DadBench / PunTune
+Copyright 2026 Adam Grenier (AIMatey)
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this project except in compliance with the License.
+A copy of the License is in the LICENSE file at the root of this repository.
+
+--------------------------------------------------------------------------------
+Base model attribution
+--------------------------------------------------------------------------------
+PunTune is a LoRA fine-tune (rank-32) derived from Inkling, a 975B-parameter
+mixture-of-experts model by Thinking Machines Lab:
+
+    https://huggingface.co/thinkingmachines/Inkling
+
+Inkling is licensed under the Apache License, Version 2.0. PunTune redistributes
+only the LoRA adapter weights (a modification of the base model); the base model
+is not included here. In the write-up and results, "inkling-base" refers to the
+unmodified Inkling checkpoint.

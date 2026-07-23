@@ -1,0 +1,15 @@
+# Training + rollout (Thinking Machines Tinker stack)
+tinker
+tinker-cookbook
+chz
+
+# LLM API clients (judges, frontier contestants via OpenRouter, native OpenAI/Anthropic)
+openai
+httpx
+aiohttp
+python-dotenv
+
+# Arena API (arena_api/)
+fastapi
+uvicorn
+pydantic

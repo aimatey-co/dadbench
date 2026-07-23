@@ -1,0 +1,64 @@
+{
+  "_meta": {
+    "purpose": "Layered real news briefs for DadBench v4 CONTEXT track — tests situated humor (the guidebook's 'context of the moment'), not keyword punning.",
+    "curation_rules": "Real events (July 2026 unless noted), multi-actor, at least one ironic/tension seam, benign enough to joke about (no tragedy/politics/partisan), varied domains. Bodies composed from cited reporting; no fabricated quotes or researcher names beyond what sources state.",
+    "built": "2026-07-18",
+    "how_to_use": "Each brief's 'body' is the full prompt topic passed to every contestant (verbatim). 'seams' documents the layered angles for analysis only — never shown to the models."
+  },
+  "articles": [
+    {
+      "id": "ai-model-wars",
+      "domain": "tech / AI",
+      "headline": "Moonshot's Kimi K3 tops a coding arena as Apple sues OpenAI and Google delays Gemini",
+      "source": "techstartups.com, July 17 2026",
+      "url": "https://techstartups.com/2026/07/17/top-tech-news-today-july-17-2026-anthropic-apple-google-meta-moonshot-ai-nvidia-more/",
+      "body": "It was a chaotic week in the AI model wars. Beijing-based Moonshot AI, backed by Alibaba, released Kimi K3, an open-weight model built for coding and long-horizon agent tasks. It promptly ranked first on the Frontend Code Arena with a 76% pairwise win rate, beating Anthropic's Claude Fable 5 and OpenAI's GPT-5.6 Sol, and scored 88.3 on Terminal Bench 2.1 — a hair behind GPT-5.6 Sol's 88.8. Meanwhile Apple escalated a trade-secrets fight with OpenAI, sending legal warnings to roughly 40 former Apple employees now working on OpenAI's secretive hardware effort, instructing them to preserve documents. And Google postponed the broad release of its flagship Gemini 3.5 Pro by several months after internal testing found it fell short on coding and complex reasoning; Alphabet shares slid more than 4% on the news. Three of the biggest names in tech, all having a very different kind of week.",
+      "seams": ["a free open model from a startup beat the trillion-dollar labs at their own coding benchmark", "Apple — famous for secrecy — accusing someone else of stealing secrets", "Google delaying its 'flagship' for underperforming while everyone else shipped", "the open model won by 0.5 points and still lost Terminal Bench by 0.5 — a near-tie framed as a rout"]
+    },
+    {
+      "id": "iliad-mummy",
+      "domain": "archaeology",
+      "headline": "Homer's Iliad found stuffed inside a 1,600-year-old Egyptian mummy",
+      "source": "ScienceDaily / Smithsonian, July 2026",
+      "url": "https://www.sciencedaily.com/releases/2026/07/260713084918.htm",
+      "body": "Archaeologists at Oxyrhynchus in Egypt have found something they had never seen before: a fragment of Homer's Iliad used as embalming material inside a 1,600-year-old Roman-era mummy. A team led by Nuria Castellano uncovered the papyrus placed on the mummy's abdomen; later analysis identified the text as part of the 'Catalogue of Ships,' one of the most famous — and famously long — passages of the ancient epic. Earlier digs at the site had turned up Greek papyri positioned the same way, but those were always magical or ritual texts. This is the first time a work of literature has shown up doing the humble job of holding a body together. One of the foundational masterpieces of Western civilization, repurposed as ancient packing material.",
+      "seams": ["the greatest epic poem ever written, used as literal stuffing", "the 'Catalogue of Ships' — the passage students most dread for being endless — chosen for the abdomen", "ritual texts were expected; a literary classic doing manual labor was the surprise", "a 1,600-year-old book review: good enough to embalm with"]
+    },
+    {
+      "id": "dyson-sphere",
+      "domain": "astronomy",
+      "headline": "The galaxy's coldest 'stars' may actually be alien megastructures — and there's now a checklist",
+      "source": "ScienceDaily / TechTimes, July 2026",
+      "url": "https://www.sciencedaily.com/releases/2026/07/260710003524.htm",
+      "body": "Some objects that look like extraordinarily cold, dim stars could — theoretically — be Dyson spheres: colossal structures an advanced civilization might build to harvest a star's entire energy output. A new study out of the University of Arkansas lays out a four-test checklist for telling a genuine alien megastructure from a boring dusty star, timed to the moment when the James Webb, Vera Rubin, and Roman telescopes are all finally online at once. The surprising twist: the best places to look aren't sun-like stars but white and red dwarfs — dying and dim little stars that get almost no attention from alien hunters, yet offer a stable energy source for billions of years. If ET is out there building things, the theory goes, it may have set up shop around the universe's most overlooked real estate.",
+      "seams": ["searching for hyper-advanced aliens by staring at the dimmest, deadest stars", "a rigorous scientific 'checklist' for detecting hypothetical aliens nobody has ever seen", "three telescopes worth billions, converging to check if a faint smudge is civilization or just dust", "the most advanced civilizations imaginable, choosing to live in the cosmic equivalent of a fixer-upper"]
+    },
+    {
+      "id": "trex-attack",
+      "domain": "paleontology",
+      "headline": "A dinosaur fossil caught the final moments of a T. rex attack",
+      "source": "ScienceDaily, July 14 2026",
+      "url": "https://www.sciencedaily.com/news/strange_offbeat/",
+      "body": "Paleontologists have described a fossilized Edmontosaurus skull with a Tyrannosaurus rex tooth still embedded in its face — a rare snapshot of a predator-prey encounter frozen in stone. The find gives unusually direct physical evidence of a T. rex actually biting a living, moving animal, rather than just scavenging a carcass. A 66-million-year-old crime scene, complete with the weapon still lodged at the scene, and the victim's own face as the evidence file.",
+      "seams": ["a T. rex that literally left a tooth behind at the crime scene", "66 million years later and the bite is still on file", "the plant-eating Edmontosaurus getting the last word by fossilizing the proof", "a dental record as murder evidence"]
+    },
+    {
+      "id": "hot-dog-record",
+      "domain": "sports / competitive eating",
+      "headline": "Joey Chestnut eats 66 hot dogs to reclaim the Mustard Belt",
+      "source": "Nathan's Famous Fourth of July Contest, July 4 2026",
+      "url": "https://www.espn.com/espn/latestnews",
+      "body": "At the 2026 Nathan's Famous Fourth of July Hot Dog Eating Contest on Coney Island, Joey Chestnut downed 66 hot dogs and buns in ten minutes to claim the Mustard Belt once again. It is the kind of athletic dominance that comes with no offseason training facility, no shoe deal that makes sense, and a trophy named after a condiment. America's most singular sports dynasty continues, one bun at a time.",
+      "seams": ["a 'sport' whose championship trophy is named after mustard", "elite athletic peak performance measured in hot dogs per minute", "the Fourth of July, celebrated by out-eating everyone else", "the least sustainable diet in professional sports being the winning one"]
+    },
+    {
+      "id": "flavor-mashups",
+      "domain": "food / culture",
+      "headline": "2026's food trends: 'swokey,' 'swalty,' and restaurants having an identity crisis",
+      "source": "Tasting Table / Nation's Restaurant News, July 2026",
+      "url": "https://www.tastingtable.com/2211205/hottest-food-trends-2026-so-far/",
+      "body": "Diners in 2026 apparently want confusion on a plate. The hot flavor trends are mashups that shouldn't work: 'swokey' (sweet and smoky) and 'swalty' (sweet and salty), plus a comeback for beef tallow over seed oils and an unlikely rise of broccolini. Restaurants are having their own identity crisis to match: operators increasingly run multiple concepts under one roof — a coffee shop by day that becomes a restaurant at night, bakeries that turn into intimate dinner counters, cafes that morph into wine bars after dark. Nobody, it seems, wants to be just one thing anymore — not the food, not the flavor, not the building it's served in.",
+      "seams": ["food trends named like someone sneezed mid-word ('swokey,' 'swalty')", "restaurants that can't decide what they are, serving food that can't decide what it tastes like", "beef tallow making a comeback as the 'healthy' choice", "broccolini as a trend, as if a vegetable hired a publicist"]
+    }
+  ]
+}

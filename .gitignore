@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+run_logs/
+run100_*.log
+run50.log
+.DS_Store
+_archive/

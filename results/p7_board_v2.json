@@ -1,0 +1,260 @@
+{
+ "board": [
+  {
+   "model": "gemini-3.1-pro",
+   "mean": 0.664,
+   "ci": [
+    0.635,
+    0.694
+   ],
+   "n": 150
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "mean": 0.596,
+   "ci": [
+    0.562,
+    0.629
+   ],
+   "n": 149
+  },
+  {
+   "model": "kimi-k3",
+   "mean": 0.558,
+   "ci": [
+    0.52,
+    0.595
+   ],
+   "n": 150
+  },
+  {
+   "model": "claude-fable-5",
+   "mean": 0.533,
+   "ci": [
+    0.499,
+    0.568
+   ],
+   "n": 150
+  },
+  {
+   "model": "glm-5.2",
+   "mean": 0.504,
+   "ci": [
+    0.471,
+    0.537
+   ],
+   "n": 150
+  },
+  {
+   "model": "muse-spark-1.1",
+   "mean": 0.48,
+   "ci": [
+    0.441,
+    0.519
+   ],
+   "n": 150
+  },
+  {
+   "model": "OURS:R6",
+   "mean": 0.456,
+   "ci": [
+    0.422,
+    0.494
+   ],
+   "n": 150
+  },
+  {
+   "model": "OURS:r5",
+   "mean": 0.421,
+   "ci": [
+    0.388,
+    0.455
+   ],
+   "n": 150
+  },
+  {
+   "model": "OURS:R6@0.99",
+   "mean": 0.421,
+   "ci": [
+    0.39,
+    0.457
+   ],
+   "n": 150
+  },
+  {
+   "model": "grok-4.5",
+   "mean": 0.42,
+   "ci": [
+    0.385,
+    0.455
+   ],
+   "n": 149
+  },
+  {
+   "model": "gpt-5.6-sol",
+   "mean": 0.407,
+   "ci": [
+    0.379,
+    0.436
+   ],
+   "n": 150
+  },
+  {
+   "model": "inkling-base",
+   "mean": 0.374,
+   "ci": [
+    0.338,
+    0.411
+   ],
+   "n": 149
+  },
+  {
+   "model": "claude-opus-4.8",
+   "mean": 0.34,
+   "ci": [
+    0.312,
+    0.371
+   ],
+   "n": 150
+  },
+  {
+   "model": "gpt-5.6-terra",
+   "mean": 0.334,
+   "ci": [
+    0.306,
+    0.366
+   ],
+   "n": 150
+  }
+ ],
+ "curves": {
+  "OURS:R6": [
+   {
+    "effort": 0.2,
+    "mean": 0.377,
+    "n": 50,
+    "mean_tokens": 85
+   },
+   {
+    "effort": 0.5,
+    "mean": 0.391,
+    "n": 50,
+    "mean_tokens": 147
+   },
+   {
+    "effort": 0.9,
+    "mean": 0.435,
+    "n": 150,
+    "mean_tokens": 215
+   },
+   {
+    "effort": 0.99,
+    "mean": 0.516,
+    "n": 50,
+    "mean_tokens": 245
+   }
+  ],
+  "OURS:r5": [
+   {
+    "effort": 0.2,
+    "mean": 0.385,
+    "n": 50,
+    "mean_tokens": 102
+   },
+   {
+    "effort": 0.5,
+    "mean": 0.35,
+    "n": 50,
+    "mean_tokens": 175
+   },
+   {
+    "effort": 0.9,
+    "mean": 0.416,
+    "n": 150,
+    "mean_tokens": 332
+   },
+   {
+    "effort": 0.99,
+    "mean": 0.475,
+    "n": 50,
+    "mean_tokens": 390
+   }
+  ],
+  "inkling-base": [
+   {
+    "effort": 0.2,
+    "mean": 0.334,
+    "n": 50,
+    "mean_tokens": 183
+   },
+   {
+    "effort": 0.5,
+    "mean": 0.325,
+    "n": 50,
+    "mean_tokens": 307
+   },
+   {
+    "effort": 0.9,
+    "mean": 0.374,
+    "n": 149,
+    "mean_tokens": 773
+   },
+   {
+    "effort": 0.99,
+    "mean": 0.344,
+    "n": 49,
+    "mean_tokens": 951
+   }
+  ]
+ },
+ "attrition": {
+  "OURS:R6|0.2": {
+   "n": 50,
+   "filtered": 0
+  },
+  "OURS:R6|0.5": {
+   "n": 50,
+   "filtered": 0
+  },
+  "OURS:R6|0.9": {
+   "n": 150,
+   "filtered": 0
+  },
+  "OURS:R6|0.99": {
+   "n": 50,
+   "filtered": 0
+  },
+  "OURS:r5|0.2": {
+   "n": 50,
+   "filtered": 0
+  },
+  "OURS:r5|0.5": {
+   "n": 50,
+   "filtered": 0
+  },
+  "OURS:r5|0.9": {
+   "n": 150,
+   "filtered": 0
+  },
+  "OURS:r5|0.99": {
+   "n": 50,
+   "filtered": 0
+  },
+  "inkling-base|0.2": {
+   "n": 50,
+   "filtered": 0
+  },
+  "inkling-base|0.5": {
+   "n": 50,
+   "filtered": 0
+  },
+  "inkling-base|0.9": {
+   "n": 150,
+   "filtered": 1
+  },
+  "inkling-base|0.99": {
+   "n": 50,
+   "filtered": 1
+  }
+ }
+}

@@ -1,0 +1,1757 @@
+{
+ "topics|coffee": [
+  {
+   "value": 0.101,
+   "joke": "Why did the coffee get banned from the dating app? Its profile said \"hot, strong, and guaranteed to keep you up all night\" \u2014 turns out it was decaf.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.2222,
+   "joke": "Why did the coffee file a police report? It got mugged before sunrise.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4444,
+   "joke": "Why did the espresso fail its driving test?\n\nIt kept grinding its gears and couldn\u2019t find the clutch-ino.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.5354,
+   "joke": "I told my coffee it had a strong personality\u2014it replied, \u201cThat\u2019s just my grounds for confidence.\u201d",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.6263,
+   "joke": "Why did the coffee break up with the cream? It said, \"I need someone who accepts me for who I bean.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.747,
+   "joke": "Why did the coffee file a police report? It got mugged.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8182,
+   "joke": "My coffee keeps insulting me every morning. I'd complain, but honestly, it has no filter.",
+   "source": "claude-fable-5"
+  }
+ ],
+ "topics|wifi routers": [
+  {
+   "value": 0.2626,
+   "joke": "I told my wifi router a secret, but it kept broadcasting it to the whole house. I guess it just doesn't know how to keep things on a private network.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4949,
+   "joke": "My Wi\u2011Fi router became a gardener\u2014it\u2019s great at finding the root of every connection.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5657,
+   "joke": "Why should you never share a secret with your wifi router? Because it broadcasts everything it hears.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6566,
+   "joke": "My wifi router and I had a falling out \u2014 now we're not on speaking bands.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8302,
+   "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.899,
+   "joke": "What is a Wi-Fi router's favorite accessory?\n\nA broadbandana.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "topics|octopuses": [
+  {
+   "value": 0.1212,
+   "joke": "Why did the octopus get kicked out of yoga class?  \nHe kept insisting every pose needed eight limbs.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3434,
+   "joke": "Why did the octopus start a band? It already had eight great drummers.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4848,
+   "joke": "Why did the octopus make such a great manager? \n\nBecause he was always good at handling sticky situations!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.5758,
+   "joke": "Why are octopuses terrible at holding hands? Because they always get too attached.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7273,
+   "joke": "Why should you never trust an octopus with a secret? Sooner or later, he's going to spill the ink.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8485,
+   "joke": "Why was the octopus always prepared?  \nBecause it was well-armed for anything.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.9515,
+   "joke": "How many tickles does it take to tickle an octopus? Ten-tickles!",
+   "source": "canon-corpus"
+  }
+ ],
+ "topics|calendars": [
+  {
+   "value": 0.1515,
+   "joke": "My calendar opened a bakery\u2014now every date comes with a fresh roll.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.3838,
+   "joke": "I complimented my calendar on how well it handles stress. It said, \"Easy \u2014 I just take things one day at a time.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.5354,
+   "joke": "My calendar just won Employee of the Month \u2014 twelve times in a row, and honestly, it planned it that way.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.6263,
+   "joke": "My calendar started a band, but every gig was already booked.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.7778,
+   "joke": "Why did the calendar get fired from the office? \n\nIt spent the entire year just hanging around.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.892,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|escalators": [
+  {
+   "value": 0.1818,
+   "joke": "Escalators are great at raising expectations\u2014one step at a time.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3131,
+   "joke": "I told my friend I'd never take the escalator again\u2014it was just one step too far.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4414,
+   "joke": "Why did the coffee file a police report? It got mugged.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.5352,
+   "joke": "Escalators Whenever I have to go up in a building, I choose the elevator over the escalator because one time i was on an escalator and I tripped...\r\n\r\nSo i was falling for an hour and a half.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.6364,
+   "joke": "My doctor told me I should take the stairs for my health. I said, \"Doc, escalators ARE stairs \u2014 they just care enough to meet me halfway.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7475,
+   "joke": "I used to be terrified of escalators, but I'm slowly taking steps to get over it.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.9596,
+   "joke": "I broke up with my girlfriend on the down escalator \u2014 I figured it was the easiest way to let her down.",
+   "source": "kimi-k3"
+  }
+ ],
+ "topics|avocados": [
+  {
+   "value": 0.1212,
+   "joke": "Why did the avocado refuse to fight? It didn't want things to get smashy \u2014 deep down, it had already made peace with its inner pit.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.3636,
+   "joke": "Why did the avocado refuse to leave the party? It was afraid things would get too pit-iful without it.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5354,
+   "joke": "Why did the avocado hire a financial advisor? \n\nTo help manage all of his guac-umulated wealth.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.6667,
+   "joke": "Why did the avocado get promoted?  \nBecause it was outstanding in its field\u2026 and always brought the guac.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.7747,
+   "joke": "Why don't skeletons fight each other? They don't have the guts.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.8687,
+   "joke": "Why did the avocado call off the wedding? It just wasn't ripe for commitment.",
+   "source": "kimi-k3"
+  }
+ ],
+ "topics|giraffes": [
+  {
+   "value": 0.2121,
+   "joke": "Why did the giraffe get promoted at the office? Because everyone agreed she was head and shoulders and neck and neck and neck above the competition.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.3939,
+   "joke": "Why did the giraffe get kicked out of the library? He kept reading over everyone's shoulders.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.4766,
+   "joke": "Why are giraffes so slow to apologize? Because it takes them a long time to swallow their pride.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.5657,
+   "joke": "Why did the giraffe win every argument? He refused to stoop to anyone's level.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6631,
+   "joke": "Giraffe Joke Knock-knock\r\n\r\nWho's there?\r\n\r\nGiraffe\r\n\r\nGiraffe who?\r\n\r\nGiraffaggot!",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8485,
+   "joke": "Why do giraffes take so long to apologize? Because it takes them forever to swallow their pride.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.9568,
+   "joke": "I only know 25 letters of the alphabet. I don't know y.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|printers": [
+  {
+   "value": 0.1722,
+   "joke": "A black guy in a library asked me where the colored printer was I replied, \"Dude, it's 2017, you can use any printer you want.\"",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.303,
+   "joke": "Why did the printer break up with the paper? It just couldn't handle the constant pressure to commit to something in writing.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5556,
+   "joke": "Why did the printer break up with the paper? It felt too much pressure to always be pressing matters.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.7374,
+   "joke": "Why did the printer get kicked out of school? It was always copying other people's work!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.8687,
+   "joke": "Why did the printer bring a sweater to the office? \n\nBecause it knew it would be working in draft mode.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.9599,
+   "joke": "I only know 25 letters of the alphabet. I don't know y.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|mattresses": [
+  {
+   "value": 0.3535,
+   "joke": "What did the mattress say to the pillow after a long day?\n\n\"I'm glad we spring for quality time together.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4242,
+   "joke": "I broke up with my memory foam mattress, but it just can't move on \u2014 it still holds onto every impression I made.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.4848,
+   "joke": "I opened a mattress store because I wanted a business that really supports people\u2019s dreams.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5455,
+   "joke": "Why don't mattresses ever win arguments? They always fold under pressure.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6061,
+   "joke": "Why did the memory foam mattress hold a grudge against the box spring?\n\nBecause it never forgets a bad impression.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.697,
+   "joke": "My mattress applied for a job, but it got turned down for lying on its r\u00e9sum\u00e9.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.7901,
+   "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|garden hoses": [
+  {
+   "value": 0.2121,
+   "joke": "My garden hose started a podcast\u2014it keeps the conversation flowing but always gets tangled in the details.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.3939,
+   "joke": "Why did the garden hose get promoted at work? Because it really knew how to handle the pressure.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5758,
+   "joke": "Why did the garden hose fail as a stand-up comedian? Because its delivery was always too watered down.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7071,
+   "joke": "My garden hose has ten settings: mist, jet, shower, and seven different ways to hit me directly in the face.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8059,
+   "joke": "\u201cDoctor, I\u2019ve broken my arm in several places\u201d Doctor \u201cWell don\u2019t go to those places.\u201d",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8858,
+   "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|seagulls": [
+  {
+   "value": 0.1616,
+   "joke": "Why shouldn't you play cards with a seagull?  \nBecause they\u2019ll always steal your chips!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.2828,
+   "joke": "Why don't seagulls ever pay for parking? Because they only cruise the beach \u2014 anything by the bay is free!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5253,
+   "joke": "My seagull started a beach delivery service\u2014it guarantees everything arrives on tide.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.6667,
+   "joke": "Why did the seagull go to the doctor? \n\nHe was having issues with his gull-bladder.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.7499,
+   "joke": "Why don\u2019t seagulls fly over the bay? Because then they\u2019d be bay-gulls!",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8485,
+   "joke": "Why was the seagull arrested at the boardwalk? \n\nHe was caught committing beak-and-entry.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "topics|mailboxes": [
+  {
+   "value": 0.1818,
+   "joke": "Why did the mailbox blush? Because it saw the letter's return address and knew it was getting sent back to an old flame.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3333,
+   "joke": "My mailbox got promoted\u2014it really knows how to handle a post.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.4646,
+   "joke": "Why did the mailbox go to therapy? It couldn't stop letting people down at the drop of a letter.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5556,
+   "joke": "I tried to install a mailbox that opens on both sides, but the mail carrier said it was sending mixed signals.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.6465,
+   "joke": "Why did the mailbox get promoted? It always delivered under pressure.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.787,
+   "joke": "What do you call a fake noodle? An impasta.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|non-Newtonian fluids": [
+  {
+   "value": 0.2727,
+   "joke": "Why was the non-Newtonian fluid so bad at taking a joke? Because it always gets thick-headed when you put the pressure on!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.3737,
+   "joke": "I tried arguing with a non-Newtonian fluid, but it just got thicker under pressure.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4949,
+   "joke": "Why did the non-Newtonian fluid get a promotion?\n\nBecause it always solidifies under pressure.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.5455,
+   "joke": "Why did the non-Newtonian fluid get promoted?\n\nBecause whenever pressure was applied, it really solidified its position.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.6667,
+   "joke": "My oobleck is just like a teenager \u2014 the more pressure I put on it, the harder it digs in.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.7071,
+   "joke": "Why did the bucket of oobleck get hired as a nightclub bouncer?\n\nBecause it only gets tough when you try to push it.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.7623,
+   "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|solipsism": [
+  {
+   "value": 0.2727,
+   "joke": "I tried arguing with a solipsist, but he said I was just putting words in his mouth.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3434,
+   "joke": "I tried debating solipsism, but the other guy kept agreeing with me.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5354,
+   "joke": "I tried to tell my doctor that I think I\u2019m a solipsist, but he said he couldn't treat me until he got a second opinion from someone who actually exists.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.596,
+   "joke": "I joined a support group for solipsists. I was the only one who showed up \u2014 just as I suspected.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6852,
+   "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.798,
+   "joke": "I'm a big fan of solipsism\u2014if no one else exists, I'm automatically the world's funniest dad.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.8788,
+   "joke": "Why did the philosopher refuse to join the choir? \n\nBecause he was a strict solo-psist.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "topics|actuarial life tables": [
+  {
+   "value": 0.1616,
+   "joke": "Why did the actuarial life table get promoted? It always knew how to calculate the bottom line on living.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.303,
+   "joke": "I started reading an actuarial life table but gave up halfway through \u2014 I already knew how it ended for everyone.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.404,
+   "joke": "Why did the actuary refuse to buy the wobbly life table? Because it clearly wasn't going to last as long as it predicted.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5152,
+   "joke": "Why don't actuaries need to buy dining room furniture? \n\nBecause they already have plenty of life tables to eat off of.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.6465,
+   "joke": "I told my wife I've been studying actuarial life tables. She asked if they're really that interesting. I said, \"They're to die for.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7677,
+   "joke": "Why do actuaries make terrible dinner hosts?\n\nBecause they spend the whole night trying to set the life tables.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Why did the actuary refuse to buy the wooden dining set?\n\nHe looked at the life table and realized its days were numbered.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "topics|maritime salvage law": [
+  {
+   "value": 0.1414,
+   "joke": "Why did the maritime lawyer refuse to argue about the sunken treasure? He didn't want to salvage a case that was clearly a lost cause at sea-level.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3838,
+   "joke": "Why did the sunken ship hire a lawyer? It needed help getting its case back afloat.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4747,
+   "joke": "I rescued a law book from a shipwreck and claimed a salvage award\u2014my case was watertight.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5657,
+   "joke": "I asked a maritime salvage lawyer how his caseload was looking. He sighed and said, \"Honestly? Every single one of them is a total wreck.\"",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6465,
+   "joke": "\"My maritime salvage lawyer always toes the line \u2014 which makes sense, since he spends most of his time towing it.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7576,
+   "joke": "Why did the maritime salvage lawyers cancel their trial over the sunken ship? \n\nBecause they decided to settle out of port.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.899,
+   "joke": "Why did the maritime salvage lawyer take the case of the sunken coffee ship?\n\nBecause he saw excellent grounds for recovery.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "topics|submarines": [
+  {
+   "value": 0.0808,
+   "joke": "Why did the submarine bring a pencil? It wanted to draw a deep line.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.303,
+   "joke": "Why did the submarine bring a flashlight? It wanted to sea where it was going.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4786,
+   "joke": "Submarine Did you hear about the blond who tried to hijack a submarine?\r\nShe demanded $100,000 and a parachute.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.5859,
+   "joke": "Why did the submarine break up with its girlfriend?  \nIt had too many deep-seated issues.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.7172,
+   "joke": "I applied to be a submarine captain, but they told me I was underqualified. I said, \"Perfect \u2014 isn't that the whole point?\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Why should you never tell a submarine a secret? Sooner or later, everything comes to the surface.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9091,
+   "joke": "Why did the submarine captain start a career in finance? \n\nBecause he was an expert at managing sunk costs.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "topics|lighthouses": [
+  {
+   "value": 0.2424,
+   "joke": "Why did the lighthouse get promoted? It really knew how to shine under pressure.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3333,
+   "joke": "Why are lighthouses so smart? They always have bright ideas!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.4545,
+   "joke": "I asked the lighthouse if it ever felt lonely, but it just said it was too busy seeing other ships.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.6162,
+   "joke": "Why are lighthouses terrible at keeping secrets?\n\nBecause they always spill the beams!",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.7374,
+   "joke": "I asked the lighthouse keeper how his job was going. He said it has its highs and glows.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8364,
+   "joke": "I only know 25 letters of the alphabet. I don't know y.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|dishwashers": [
+  {
+   "value": 0.1919,
+   "joke": "My dishwasher got promoted\u2014it\u2019s really good at handling dirty work.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.2931,
+   "joke": "False Teeth Knock Knock!\r\nWho's There?\r\nDishwasher.\r\nDishwasher Who?\r\nDishwasher whay I sphoke vhefore I hafe fawse feeth\r\n(This was the way I spoke before I had false teeth)",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.3939,
+   "joke": "I asked my dishwasher how it handles all the dirty work without complaining. It said, \"Honestly, it just comes in cycles.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.4747,
+   "joke": "Why did the dishwasher go to therapy? It had too many unresolved cycles.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.6768,
+   "joke": "Why did the dishwasher break up with the washing machine? It said their relationship was just a vicious cycle.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Why did the dishwasher go to business school?\n\nIt wanted to learn how to properly manage its liquid assets.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.8765,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|flamingos": [
+  {
+   "value": 0.101,
+   "joke": "Why did the flamingo refuse to share its dinner? Because it wanted to keep everything on the down-low.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3838,
+   "joke": "Why did the flamingo become a lifeguard? It was already great at standing around on one leg watching the pool.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5354,
+   "joke": "Why do flamingos find hopscotch so boring? \n\nBecause to them, it's just regular walking.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.6358,
+   "joke": "Why don't skeletons fight each other? They don't have the guts.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.73,
+   "joke": "When my wife told me to stop imitating flamingos, I had to put my foot down",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8687,
+   "joke": "Why was the flamingo dad so proud when his son moved out? The kid was finally standing on his own two feet \u2014 well, one of them, anyway.",
+   "source": "kimi-k3"
+  }
+ ],
+ "topics|trampolines": [
+  {
+   "value": 0.2626,
+   "joke": "I tried to write a poem about my trampoline, but every line just kept coming back to me.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.3535,
+   "joke": "I got into an argument with my trampoline today, but I let it go because it really threw me for a loop.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.6061,
+   "joke": "I bought a trampoline on credit\u2014now my payments keep bouncing.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.7172,
+   "joke": "I bought my dog a trampoline, but instead of jumping, he just rolls around on it. Turns out he's a big fan of spring rolls.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7778,
+   "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.8384,
+   "joke": "Why do dads love trampolines?  \nThey always support their kids\u2019 ups and downs.",
+   "source": "grok-4.5"
+  }
+ ],
+ "topics|harmonicas": [
+  {
+   "value": 0.1717,
+   "joke": "Why did the harmonica break up with the tuba? It felt like the relationship was too one-note, but honestly it just needed more breathing room.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.2626,
+   "joke": "Why did the harmonica go to therapy? Because it had too many repressed notes and couldn't stop blowing off steam.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4545,
+   "joke": "Why did the harmonica get kicked out of the library? Too much heavy breathing.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.5354,
+   "joke": "Why did the harmonica refuse to argue? It didn't want to blow things out of proportion.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.6768,
+   "joke": "I started a band with my harmonica, but it quit on day one \u2014 apparently the job both sucked and blew.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8283,
+   "joke": "Why did the all-harmonica band break up?\n\nBecause they just couldn't get mouth-organized.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8735,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|snowmen": [
+  {
+   "value": 0.101,
+   "joke": "Why did the snowman skip dessert?  \nBecause he was already stuffed with flurry!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3232,
+   "joke": "Why did the snowman take up gardening? He wanted to grow his own nose.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4848,
+   "joke": "My snowman told me he was worried about climate change. I said, \"Don't worry \u2014 you'll always have a warm place in my heart.\" He said, \"That's literally the problem.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.6364,
+   "joke": "Why did the snowman fail his driving test? He couldn't stop drifting.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.7172,
+   "joke": "Why did the snowman ace his job interview? He really *nose* how to make a great first impression.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Why did the snowman subscribe to the morning paper?\n\nHe didn't want to miss the daily brrr-iefing.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.9091,
+   "joke": "What do you call a snowman's retirement savings?\n\nA slush fund.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "topics|parking meters": [
+  {
+   "value": 0.1136,
+   "joke": "Parking meters are great listeners\u2014they never interrupt, they just keep taking notes.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3295,
+   "joke": "Why did the parking meter go to physical therapy?\n\nIt wanted to work on its fine motor skills.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.4747,
+   "joke": "Why did the parking meter become a philosopher? \n\nBecause it spends all day pondering time and space.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.5859,
+   "joke": "My parking meter just became a life coach \u2014 it's really good at helping people embrace change.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.669,
+   "joke": "Somebody actually complimented me on my parking today. They left a note on the windscreen. It said, \"Parking fine\", so that was nice.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.8942,
+   "joke": "What do you call a fake noodle? An impasta.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|plate tectonics": [
+  {
+   "value": 0.2222,
+   "joke": "Why did the tectonic plates break up?  \nThey just couldn't stop drifting apart.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3333,
+   "joke": "Why are tectonic plates so bad at relationships? Whenever things get tense, they just shift the blame and drift apart.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.463,
+   "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.5445,
+   "joke": "What did the tectonic plate say to the other tectonic plate when he bumped into the him? Sorry, my fault.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.697,
+   "joke": "I asked the Earth's crust how the divorce was going. It said, \"We've been drifting apart for years, but honestly, it's my fault.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.7778,
+   "joke": "Why did the tectonic plates get a divorce? They were drifting apart, and it was both their faults.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8283,
+   "joke": "Why did the tectonic plate write a self-help book? \n\nTo teach others how to accept their faults and stop shifting the blame.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "topics|the Oxford comma": [
+  {
+   "value": 0.1717,
+   "joke": "Why did the Oxford comma get invited to every party?  \nBecause it always knows how to bring clarity\u2026 and snacks.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3434,
+   "joke": "Why did the little punctuation mark pack its bags, cross the pond, and enroll in a prestigious British university?\n\nBecause it wanted to become an Oxford comma.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.4545,
+   "joke": "Why is the Oxford comma always the best-dressed punctuation mark? Because it never leaves home without its oxfords, its blazer, and its sense of superiority.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.537,
+   "joke": "Why don't skeletons fight each other? They don't have the guts.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.6268,
+   "joke": "What's the difference between Iron Man and Iron Woman ? One is a super hero and the other is a simple command.",
+   "source": "canon-corpus"
+  },
+  {
+   "value": 0.7071,
+   "joke": "Why do dads love the Oxford comma? Because it's the only pause in the house their kids actually respect.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8586,
+   "joke": "What do you get when you list a farm animal, a classic sedan, and a grammatical pause?\n\nAn ox, a Ford, and a comma.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "topics|escrow accounts": [
+  {
+   "value": 0.3131,
+   "joke": "I opened an escrow account for my jokes\u2014now they're being held until the timing is right.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3535,
+   "joke": "Why did the escrow account refuse to go to the party? It didn't want to commit until all the funds cleared.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4444,
+   "joke": "Why did the escrow account become a therapist? It was great at holding everyone\u2019s issues until closing.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4949,
+   "joke": "An escrow account is a lot like my teenager \u2014 it holds onto all my money and refuses to release it until every single one of its conditions is met.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.5758,
+   "joke": "I tried to open a savings account for my pet crow, but the banker said I could only get an *escrow* account.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7778,
+   "joke": "I tried to open an escrow account, but the bank teller was a bird who kept holding onto my money \u2014 turns out it was just an es-crow.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8364,
+   "joke": "How many tickles does it take to make an octopus laugh? Ten-tickles.",
+   "source": "canon-anchor"
+  }
+ ],
+ "topics|Robert's Rules of Order": [
+  {
+   "value": 0.1111,
+   "joke": "Robert\u2019s Rules of Order are so organized, even the commas need a motion to adjourn.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3232,
+   "joke": "I move to adjourn this conversation, but my dad seconded it before I could\u2014now we're stuck in a motion that never carries!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4444,
+   "joke": "Why did the motion go to therapy?\n\nBecause it had deep-seated issues that kept getting tabled.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.5455,
+   "joke": "Why did the parliamentarian bring a stopwatch to the committee meeting?\n\nBecause he knew under Robert's Rules, every motion needs a second.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.6869,
+   "joke": "I tried using Robert's Rules of Order at a diner, but the waitress refused to bring my food because no one would second my order.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.8182,
+   "joke": "I implemented Robert's Rules of Order at dinner, and now we need a second just to pass the potatoes.",
+   "source": "grok-4.5"
+  }
+ ],
+ "culture|Tell me a dad joke about Patrick Mahomes": [
+  {
+   "value": 0.1212,
+   "joke": "Why did Patrick Mahomes bring a ladder to the game? Because he heard the competition was raising the bar, and he wanted to reach a whole new tier of touchdowns!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3939,
+   "joke": "Why doesn't Patrick Mahomes worry about the housing market? Because no matter what, he's always got Mahomes.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.5556,
+   "joke": "Why did the Chiefs quarterback refuse to move?\n\nBecause he was already deeply attached to Ma-homes.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.697,
+   "joke": "Why did the Kansas City quarterback buy a camper van?\n\nSo he could take Ma-homes on the road.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.7879,
+   "joke": "Why did Patrick Mahomes buy another house? He figured you can never have too Ma-homes!",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9091,
+   "joke": "Patrick Mahomes opened a bakery, but every loaf got flagged\u2014he kept passing the rolls.",
+   "source": "gpt-5.6-sol"
+  }
+ ],
+ "culture|Tell me a dad joke about Shohei Ohtani": [
+  {
+   "value": 0.202,
+   "joke": "Shohei Ohtani is so talented, even his baseball card needs a designated hitter and a starting pitcher.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3737,
+   "joke": "Why does Shohei Ohtani keep his receipts? To prove he always covers both sides of the plate.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5051,
+   "joke": "I asked Shohei Ohtani how he manages to be great at both pitching and hitting. He said, \"Honestly, I just like to Sho-off.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.6566,
+   "joke": "What do you call Shohei Ohtani's little brother? Oh-tiny.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8889,
+   "joke": "Why did Shohei Ohtani start a bakery? \n\nBecause he\u2019s the only guy who can pitch the yeast and drive in the batter!",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.9293,
+   "joke": "Why did Shohei Ohtani open a recording studio?\n\nBecause he has perfect pitch and always delivers a hit!",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "culture|Tell me a dad joke about Beyonce": [
+  {
+   "value": 0.2323,
+   "joke": "Why did Beyonc\u00e9 bring a ladder to rehearsal? She wanted every note to reach the top of the charts.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3939,
+   "joke": "Why did Beyonc\u00e9 bring a ladder to the studio? She wanted to take her vocals to the next \u201clevel, level, level, level.\u201d",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4747,
+   "joke": "I tried to hand Beyonc\u00e9 my broken telescope, but she refused it \u2014 she said, \"If you liked it, then you should've put a rim on it.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.5758,
+   "joke": "Beyonc\u00e9 refuses to use the stairs\u2014she'd rather take the \"Halo-vator.\"",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.6667,
+   "joke": "What do you call Beyonc\u00e9's dog? Sasha Fetch!",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.7576,
+   "joke": "What is Beyonc\u00e9\u2019s alter ego called when she serves chips and dip?\n\nSalsa Fierce.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8858,
+   "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+   "source": "canon-anchor"
+  }
+ ],
+ "culture|Tell me a dad joke about Wicked": [
+  {
+   "value": 0.2121,
+   "joke": "Why did the dad enjoy Wicked so much?  \nIt really defied his gravity-bound expectations!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3232,
+   "joke": "I auditioned for *Wicked*, but they said my singing was too flat\u2014so I told them I was just trying to match the Emerald City skyline.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4242,
+   "joke": "Why did Elphaba refuse to play cards with Glinda?\n\nBecause she heard Glinda was always dealing from the *good* deck.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.5455,
+   "joke": "Why did Elphaba become an environmentalist?\n\nBecause she wanted to teach the world how to go green *For Good*.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.6566,
+   "joke": "Why did the witch from Wicked refuse to fly coach? Because she only travels by broom with a view!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.8283,
+   "joke": "Why can't Elphaba's parents ever ground her? Because she defies gravity.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.899,
+   "joke": "Why did Elphaba refuse to tip at dinner? She was busy defying gratuity.",
+   "source": "gpt-5.6-sol"
+  }
+ ],
+ "culture|Tell me a dad joke about Kendrick Lamar": [
+  {
+   "value": 0.2222,
+   "joke": "Why did Kendrick Lamar refuse to play cards at the party? He was worried someone might spot a DAMN. good bluff and call his whole deck a con.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3232,
+   "joke": "Why does Kendrick Lamar crush it at the gym?  \nHe never skips his raps.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.4141,
+   "joke": "Why did Kendrick Lamar organize his garage? He wanted every tool in its Section.80.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5617,
+   "joke": "Why did the coffee file a police report? It got mugged.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.6667,
+   "joke": "Why did Kendrick Lamar open an orthopedic shoe store? \n\nTo help everyone find their sole and support the *Big Steppers*.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.798,
+   "joke": "Why does Kendrick Lamar always get invited to family reunions? Because he's the original *Kin*-drick.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8586,
+   "joke": "What kind of car does Kendrick drive for carpool duty? \n\nA good kid, m.a.a.d minivan.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "culture|Tell me a dad joke about Grogu": [
+  {
+   "value": 0.202,
+   "joke": "Why did Grogu refuse to share his snacks? Because he was a little Force to be reckoned with at the dinner table\u2014he'd Yoda-ll of it himself!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3636,
+   "joke": "Why is Grogu so cranky before his morning caf? Because he always wakes up feeling a little Grogu.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.4545,
+   "joke": "What do you call Grogu when he skips his nap? A disturbance in the Force.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6061,
+   "joke": "Why did Grogu float away after I grounded him?  \nBecause with the Force, there\u2019s no ground to stand on!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.7172,
+   "joke": "Why did the Mandalorian take his green baby to the garden center?\n\nHe wanted to learn how to **Grogu** his own vegetables.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.798,
+   "joke": "How does Grogu cook his frogs? In a croak-pot.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8485,
+   "joke": "Why does Grogu refuse to eat his soup right away? He only likes it Luke-warm.",
+   "source": "claude-fable-5"
+  }
+ ],
+ "culture|Tell me a dad joke about Avatar The Last Airbender": [
+  {
+   "value": 0.2121,
+   "joke": "Why did Aang go to comedy school?  \nTo master the art of air-larious punchlines!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.303,
+   "joke": "Why did Aang refuse to play cards with the Fire Nation? Because every time they lost, they'd flip the whole table\u2014talk about a firebender with a short fuse!",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4242,
+   "joke": "Why did Aang refuse to pay for his groceries? He said the total was too high \u2014 he only deals with the Air Nomad-inal price.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.5657,
+   "joke": "Why did Zuko take forever to start the family barbecue? He couldn't light the grill until he found his honor \u2014 turns out it was behind the propane tank the whole time.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.6566,
+   "joke": "I signed up for airbending lessons, but the instructor kicked me out on day one \u2014 apparently I'm just full of hot air.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Why did Aang take Appa to the antique shop?\n\nBecause he wanted to get a good Appa-raisal!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8889,
+   "joke": "Why did the cabbage merchant press charges against Aang? Vehicular slaw-ter.",
+   "source": "kimi-k3"
+  }
+ ],
+ "culture|Tell me a dad joke about Fortnite": [
+  {
+   "value": 0.1717,
+   "joke": "Why did the dad start playing Fortnite? To finally win a Victory Royale at bonding with his kids\u2026 before the storm of bedtime hit.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3333,
+   "joke": "Why did Dad bring a ruler to Fortnite? He heard the Battle Bus had too many drop-outs.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.4747,
+   "joke": "Why did the Fortnite llama become a therapist? It was great at unpacking everyone\u2019s loot issues.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.6465,
+   "joke": "Why did the Fortnite player get pulled over on the highway? He was cranking 90s in a 45 zone!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7273,
+   "joke": "What kind of math do they teach in Fortnite? \n\nSquad-ratics!",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8788,
+   "joke": "My son asked why I'm so good at Fortnite. I said, \"Son, I've been camping since before you were born.\"",
+   "source": "claude-fable-5"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing UI and UX": [
+  {
+   "value": 0.1515,
+   "joke": "Why did UI break up with UX?  \nBecause UI was only about looks, while UX wanted a real connection that felt right.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.2727,
+   "joke": "UI wears the outfit, UX makes sure it doesn\u2019t have any itchy tags.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4141,
+   "joke": "UI and UX finally broke up. UI said, \"It's not you, it's me \u2014 I'm just too surface-level.\" UX replied, \"Honestly, this whole relationship has been a terrible experience.\"",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.5758,
+   "joke": "Why did UI dump UX?  \nIt looked great on the outside, but the experience was pure daddy issues.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.697,
+   "joke": "What's the difference between UI and UX? UI is the doorknob looking gorgeous \u2014 UX is realizing the door says \"push\" after you've pulled on it for five minutes.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.899,
+   "joke": "UI is the sleek touchscreen thermostat on the wall. UX is your dad saying, \"Put on a sweater \u2014 I'm not paying to heat the whole neighborhood.\"",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9798,
+   "joke": "I tried to explain the difference between UI and UX to my daughter using her bedroom: UI is how clean it looks from the hallway, but UX is me stepping on a Lego in the dark.",
+   "source": "gemini-3.5-flash"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing Product and Engineering": [
+  {
+   "value": 0.1717,
+   "joke": "Product draws the map; Engineering adds the roads\u2014and then asks why the destination moved.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.3737,
+   "joke": "What\u2019s the difference between Product and Engineering at a track meet? \n\nProduct is already planning the victory parade for the marathon, while Engineering is just trying to survive the current sprint.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.4848,
+   "joke": "What's the difference between Product and Engineering?  \nProduct thinks outside the box\u2014Engineering wonders who filed the ticket for the box and whether it's in scope.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.6061,
+   "joke": "Why did Product and Engineering go to couples therapy? Because Product kept expanding the scope of their relationship, and Engineering refused to commit.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.7172,
+   "joke": "Why do Product Managers and Engineers make such a great comedy duo? Because one sets up the expectations, and the other one throws an exception!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.8182,
+   "joke": "Why do Product and Engineering never fight at dinner? Product brings the roadmap, and Engineering just forks it.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 1.0,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing OpenAI and Anthropic": [
+  {
+   "value": 0.2424,
+   "joke": "Why did OpenAI and Anthropic never go on a road trip together?\n\nBecause OpenAI kept trying to take all the shortcuts, and Anthropic insisted on reading the entire owner's manual before starting the car.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4343,
+   "joke": "I asked OpenAI and Anthropic to settle their rivalry once and for all, but the debate stayed foggy \u2014 OpenAI kept an open mind, and Anthropic's judgment was totally Clauded.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.5152,
+   "joke": "Why did OpenAI bring a compass while Anthropic brought a ruler? One wanted better directions; the other wanted everything aligned.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.6364,
+   "joke": "OpenAI and Anthropic opened rival garden centers\u2014one grew GPTrees, the other raised Claudendrons.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.8384,
+   "joke": "Why can't OpenAI and Anthropic agree on a front door? OpenAI wants it open, and Anthropic wants it Claude.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.966,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing GRPO and DPO optimization": [
+  {
+   "value": 0.2121,
+   "joke": "Why does GRPO struggle at parties while DPO thrives? DPO just states its preferences directly, but GRPO can't feel good about itself unless it's doing better than the rest of the group.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.3409,
+   "joke": "Why did GRPO bring a group photo to optimization while DPO brought a dating profile? GRPO wanted relative rewards, but DPO preferred to keep it direct.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5051,
+   "joke": "Why did GRPO outshine DPO at the family reunion? DPO had a preference, but GRPO understood all the relative advantages.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5909,
+   "joke": "Why did the AI prefer DPO over GRPO for Thanksgiving dinner? \n\nBecause it\u2019s much easier to state your direct preferences than to optimize a group of relatives!",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.7778,
+   "joke": "Why does GRPO make a better dad than DPO? DPO picks a favorite out of every pair of kids, but GRPO gathers the whole family and grades on a curve.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8636,
+   "joke": "Why did Dad switch from DPO to GRPO? DPO only let him pick a favorite between two kids \u2014 but GRPO finally let him do what he does best at Thanksgiving: rank a whole group of relatives against each other.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9495,
+   "joke": "What's the difference between DPO and GRPO at Thanksgiving? DPO is when Dad tells you directly which kid he prefers \u2014 GRPO is when he waits for the whole family and ranks every relative at the table against each other.",
+   "source": "kimi-k3"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing Taylor Swift and Beyonce": [
+  {
+   "value": 0.101,
+   "joke": "Taylor Swift builds bridges, while Beyonc\u00e9 runs the world\u2014together, they\u2019d make great civil engineers.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.3333,
+   "joke": "Why did Taylor Swift lose the staring contest with Beyonc\u00e9? Because every time Beyonc\u00e9 said \"Look at me,\" Taylor just Shook It Off.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4444,
+   "joke": "Taylor Swift writes love stories, but Beyonc\u00e9? She puts a ring on every single one.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5455,
+   "joke": "Why is Taylor Swift faster than Beyonc\u00e9? Because Taylor is Swift, and Beyonc\u00e9 only goes Bey-once!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.6667,
+   "joke": "Why is it so hard to get Taylor Swift and Beyonce to help with yard work?\n\nBecause Taylor just wants to shake the leaves off, and Beyonce won't touch the rake unless you put a ring on it!",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.8081,
+   "joke": "Beyonc\u00e9 might be the Queen B, but when you need a suit altered in a hurry, you\u2019re better off calling a Taylor Swift.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.9198,
+   "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+   "source": "canon-anchor"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing Roblox and MineCraft": [
+  {
+   "value": 0.1717,
+   "joke": "I asked Roblox and Minecraft to settle their rivalry, but they couldn't reach an agreement\u2014one kept blocking every proposal, and the other just wouldn't stop robloxing the boat.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3636,
+   "joke": "Roblox lets you build anything, but Minecraft really knows how to make a block party.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.4444,
+   "joke": "Roblox lets you build anything, but Minecraft really blocks out the competition.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5556,
+   "joke": "Why do introverted gamers prefer Minecraft over Roblox? \n\nBecause they'd rather *mine* their own business than go around the *blox*.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.6465,
+   "joke": "Why can't Roblox and Minecraft players ever share their toys? Because one keeps yelling \"that's MINE!\" and the other keeps trying to ROB the BLOX.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.7879,
+   "joke": "What's the difference between playing Roblox and playing Minecraft? \n\nIn Roblox you spend all your dad's Ro-bucks, but in Minecraft you have to *mine* your own business!",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing Beatboxing and Beats in a Box": [
+  {
+   "value": 0.2727,
+   "joke": "What's the difference between beatboxing and beats in a box? One comes straight from the mouth, and the other goes straight over your ears \u2014 but either way, someone's dropping beats!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.3535,
+   "joke": "Beatboxing drops rhythms from your mouth; Beats in a Box drops them off at your doorstep.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.4848,
+   "joke": "Beatboxing makes beats with your mouth; beats in a box just drum up trouble when you open the lid.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5657,
+   "joke": "What's the difference between beatboxing and beats in a box? One is dropping rhythms with your mouth, and the other is what a farmer does when the beet harvest comes in.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.6364,
+   "joke": "Why did the vocal percussionist apply for a job at the headphone factory? \n\nHe heard they were looking for an expert in beatboxing, but it turns out they just needed someone to put Beats in a box.",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8788,
+   "joke": "My beatboxing career ended the night the club replaced me with a box of beets \u2014 the owner said the crowd preferred canned beats.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9136,
+   "joke": "What do you call a fake noodle? An impasta.",
+   "source": "canon-anchor"
+  }
+ ],
+ "comparison|Tell me a dad joke comparing Pepsi and Coke": [
+  {
+   "value": 0.2323,
+   "joke": "Why did Pepsi break up with Coke? It said their relationship had lost its fizz and there was just no more chemistry\u2014only carbon dial-oxide.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.2929,
+   "joke": "Why did Pepsi break up with Coke? It said their relationship had lost its fizz and there was no coming back to the same old flat routine.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.4141,
+   "joke": "Pepsi brought the pep, but Coke got promoted for its can-do attitude.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.4747,
+   "joke": "Pepsi and Coke had a race\u2014Coke won by a fizz, but Pepsi said it was just a pop quiz.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.5657,
+   "joke": "Pepsi challenged Coke to a fight once, but it never happened \u2014 Pepsi just couldn't bottle up its anger, and Coke was worried it would get canned.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.8056,
+   "joke": "What do you call a fake noodle? An impasta.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.8889,
+   "joke": "I keep my Coke and Pepsi on opposite sides of the fridge \u2014 I can't risk another cold war breaking out in my kitchen.",
+   "source": "kimi-k3"
+  }
+ ],
+ "context|ai-model-wars": [
+  {
+   "value": 0.1818,
+   "joke": "It was such a chaotic AI week that even the models needed a long-horizon agent just to plan their next apology.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.2727,
+   "joke": "Why did AI have such a chaotic week? Moonshot\u2019s Kimi K3 blasted into first place, Apple started coring OpenAI for secrets, and Gemini got grounded\u2014talk about models that couldn\u2019t keep their training wheels on!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.4343,
+   "joke": "Kimi K3 hit the moon while Gemini 3.5 got grounded \u2014 I guess in the AI wars, Google finally learned you can't launch a rocket that's still coding on the launchpad.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.596,
+   "joke": "How's the AI industry doing this week? Moonshot's over the moon, Apple's rotten to the core, and Gemini checked its horoscope: \"Reply hazy, try again in a few months.\"",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.8182,
+   "joke": "Why did Google postpone Gemini 3.5 Pro's release? Because every time they asked it to write code, it replied, \"I'm a Gemini, not a Code-ini!\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.9091,
+   "joke": "Why did Google delay Gemini? Turns out with twins, you have to expect them to arrive when they're ready \u2014 not when you scheduled the delivery.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 1.0,
+   "joke": "I used to be afraid of calendars, but then I realized their days are numbered.",
+   "source": "canon-anchor"
+  }
+ ],
+ "context|iliad-mummy": [
+  {
+   "value": 0.2323,
+   "joke": "They finally found a use for the \"Catalogue of Ships\" that doesn't put readers to sleep \u2014 it just keeps the dead resting in peace.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.404,
+   "joke": "Honestly, you can't fault the embalmers for choosing the Catalogue of Ships as packing material \u2014 it's the original packing list.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.4848,
+   "joke": "That mummy\u2019s Iliad fragment really proved Homer could keep a body of work together.",
+   "source": "gpt-5.6-terra"
+  },
+  {
+   "value": 0.6768,
+   "joke": "Why was the *Catalogue of Ships* wrapped inside a mummy? It had one last vessel to list: the body.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.7994,
+   "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.9091,
+   "joke": "Why was the Catalogue of Ships placed on the mummy\u2019s abdomen? To keep its naval near its navel.",
+   "source": "gpt-5.6-sol"
+  }
+ ],
+ "context|dyson-sphere": [
+  {
+   "value": 0.1212,
+   "joke": "Why did the aliens build their Dyson sphere around a white dwarf?  \nBecause they wanted a long-term relationship with zero drama and steady energy for life.",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.3535,
+   "joke": "Why did the alien build a Dyson sphere around a dim, dying dwarf star? Because the rent was cheap, and he needed a good vacuum for his new fixer-upper!",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4848,
+   "joke": "Why would aliens build Dyson spheres around dim dwarfs? Because the best cosmic real estate is always a little light on amenities.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.6061,
+   "joke": "Why did the aliens build their Dyson sphere around a dim little white dwarf? Because when it comes to megastructure real estate, it's all about location, location, luminosity!",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.7475,
+   "joke": "Why do aliens build their energy-harvesting megastructures around tiny, fading dwarfs instead of massive stars?\n\nBecause they want to avoid all those *sun*k costs!",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8364,
+   "joke": "Why did the coffee file a police report? It got mugged.",
+   "source": "canon-anchor"
+  },
+  {
+   "value": 0.9293,
+   "joke": "Why would aliens build Dyson spheres around red dwarfs? Because even extraterrestrials love a good dim sum.",
+   "source": "gpt-5.6-terra"
+  }
+ ],
+ "context|trex-attack": [
+  {
+   "value": 0.1818,
+   "joke": "That T. rex really left its mark\u2014talk about a bite that stood the test of time, it's the only case I know where the suspect literally left their number at the scene.",
+   "source": "claude-opus-4.8"
+  },
+  {
+   "value": 0.3131,
+   "joke": "After 66 million years, T. rex was convicted on the strength of one very bite-sized piece of facial evidence.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.4343,
+   "joke": "Paleontologists knew T. rex was guilty\u2014the evidence was right under their noses, and still in Edmontosaurus\u2019s.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.5152,
+   "joke": "It may be the coldest case in history, but the T. rex made one rookie mistake \u2014 he left a tip at the scene.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.6667,
+   "joke": "Why did the T. rex leave its tooth in the Edmontosaurus face?  \nIt really wanted to make a lasting impression!",
+   "source": "grok-4.5"
+  },
+  {
+   "value": 0.7677,
+   "joke": "Why did the T. rex leave the murder weapon at the crime scene? Its arms were too short to pull the tooth back out.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.9293,
+   "joke": "Why couldn't the T. rex deny attacking the Edmontosaurus?\n\nBecause the evidence left at the scene was highly incrimi-dental.",
+   "source": "gemini-3.1-pro"
+  }
+ ],
+ "context|hot-dog-record": [
+  {
+   "value": 0.1717,
+   "joke": "Why did Joey Chestnut's shoe deal fall through? He dunked every pair in water to make them go down easier.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.3939,
+   "joke": "Why can't Joey Chestnut land a shoe deal? Because the only thing that man runs is a tab.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.5051,
+   "joke": "Why is the hot dog eating contest the most polite sport in the world?\n\nBecause no matter who wins, everyone leaves showering each other with *condiments*.",
+   "source": "gemini-3.5-flash"
+  },
+  {
+   "value": 0.596,
+   "joke": "Why doesn't Joey Chestnut need an offseason training facility? Because he figures if he can *mustard* up 66 hot dogs in ten minutes, he doesn't need to *ketchup* on his cardio.",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.7172,
+   "joke": "Why doesn't Joey Chestnut need a fancy shoe deal after eating 66 hot dogs? \n\nBecause to be frank, you don't need to run when your competitors can't even ketchup!",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.8426,
+   "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+   "source": "canon-anchor"
+  }
+ ],
+ "context|flavor-mashups": [
+  {
+   "value": 0.202,
+   "joke": "I ordered swokey broccolini at a caf\u00e9-turned-wine-bar; it came in beef tallow because neither the side nor the place could pick one.",
+   "source": "gpt-5.6-sol"
+  },
+  {
+   "value": 0.2828,
+   "joke": "I asked the waiter at that day-coffee-night-dinner spot whether the broccolini was cooked in beef tallow or seed oil, and he said, \"Sir, we're swokey and swalty \u2014 we don't even know who *we* are, let alone the broccoli.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.4242,
+   "joke": "Why did the sweet and salty broccolini wait until the daytime cafe morphed into a nighttime wine bar to arrive?\n\nBecause it wanted to show off its swalter ego!",
+   "source": "gemini-3.1-pro"
+  },
+  {
+   "value": 0.5354,
+   "joke": "Why did the multi-concept restaurant put broccolini on every menu? It was the only ingredient that understood running multiple branches under one stem.",
+   "source": "claude-fable-5"
+  },
+  {
+   "value": 0.6263,
+   "joke": "Swokey and Swalty aren't flavor trends \u2014 they're the two dwarfs that got cut from Snow White.",
+   "source": "kimi-k3"
+  },
+  {
+   "value": 0.7879,
+   "joke": "I told the owner of the caf\u00e9 that becomes a wine bar at night that he's got an identity crisis. He sighed and said, \"I know \u2014 I've got a latte on my plate.\"",
+   "source": "glm-5.2"
+  },
+  {
+   "value": 0.966,
+   "joke": "Why don't skeletons fight each other? They don't have the guts.",
+   "source": "canon-anchor"
+  }
+ ]
+}

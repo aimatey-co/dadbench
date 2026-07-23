@@ -1,0 +1,133 @@
+{
+ "muse-default": {
+  "model": "meta/muse-spark-1.1",
+  "reasoning": null,
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 1169,
+  "usd_per_call": 0.00538,
+  "overall": 0.506,
+  "ours": 0.509,
+  "n_ours": 76,
+  "frontier": 0.335,
+  "n_frontier": 18
+ },
+ "muse-cap2048": {
+  "model": "meta/muse-spark-1.1",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 1187,
+  "usd_per_call": 0.00545,
+  "overall": 0.499,
+  "ours": 0.453,
+  "n_ours": 76,
+  "frontier": 0.51,
+  "n_frontier": 18
+ },
+ "mimo-cap2048": {
+  "model": "xiaomi/mimo-v2.5-pro",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 1890,
+  "usd_per_call": 0.00275,
+  "overall": 0.501,
+  "ours": 0.436,
+  "n_ours": 76,
+  "frontier": 0.501,
+  "n_frontier": 18
+ },
+ "nemotron-cap2048": {
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 779,
+  "usd_per_call": 0.0024,
+  "overall": 0.458,
+  "ours": 0.393,
+  "n_ours": 76,
+  "frontier": 0.422,
+  "n_frontier": 18
+ },
+ "gemma-4-31b": {
+  "model": "google/gemma-4-31b-it",
+  "reasoning": null,
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 51,
+  "usd_per_call": 6e-05,
+  "overall": 0.489,
+  "ours": 0.549,
+  "n_ours": 76,
+  "frontier": 0.16,
+  "n_frontier": 18
+ },
+ "deepseek-flash-high": {
+  "model": "deepseek/deepseek-v4-flash",
+  "reasoning": {
+   "effort": "high"
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 856,
+  "usd_per_call": 0.00024,
+  "overall": 0.313,
+  "ours": 0.205,
+  "n_ours": 76,
+  "frontier": 0.421,
+  "n_frontier": 18
+ },
+ "deepseek-pro-cap": {
+  "model": "deepseek/deepseek-v4-pro",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 1016,
+  "usd_per_call": 0.00236,
+  "overall": 0.449,
+  "ours": 0.378,
+  "n_ours": 76,
+  "frontier": 0.464,
+  "n_frontier": 18
+ },
+ "minimax-m3-cap": {
+  "model": "minimax/minimax-m3",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 880,
+  "usd_per_call": 0.00118,
+  "overall": 0.371,
+  "ours": 0.337,
+  "n_ours": 76,
+  "frontier": 0.509,
+  "n_frontier": 18
+ },
+ "qwen3.7-plus-cap": {
+  "model": "qwen/qwen3.7-plus",
+  "reasoning": {
+   "max_tokens": 2048
+  },
+  "n": 101,
+  "fails": 0,
+  "mean_tokens_per_call": 1261,
+  "usd_per_call": 0.00169,
+  "overall": 0.472,
+  "ours": 0.424,
+  "n_ours": 76,
+  "frontier": 0.57,
+  "n_frontier": 18
+ }
+}
