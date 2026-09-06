@@ -75,6 +75,9 @@ TINKER_TIMEOUT = float(os.environ.get("TINKER_TIMEOUT", "90"))
 OR_TIMEOUT = float(os.environ.get("OR_TIMEOUT", "75"))
 # Optional Slack Incoming Webhook. Unset = notifications silently disabled.
 SLACK_WEBHOOK_URL = os.environ.get("SLACK_WEBHOOK_URL", "")
+# Keep the Tinker samplers hot so the pinned model never cold-starts (60-95s) mid-round.
+# Warms at startup, then re-pings every KEEPWARM_SEC (0 disables).
+KEEPWARM_SEC = int(os.environ.get("KEEPWARM_SEC", "180"))
 
 BLOCKLIST = re.compile(
     r"\b(nigg|faggot|kike|spic\b|chink|tranny|rape|beheading)", re.IGNORECASE
@@ -95,6 +98,7 @@ _ip_hits: dict[str, list[float]] = {}
 _ip_day: dict[str, tuple[str, int]] = {}  # ip -> (utc_date, accepted count today)
 _slack_last: dict[str, float] = {}  # throttle key -> last-sent loop time
 _bg_tasks: set = set()  # keep fire-and-forget tasks referenced until they finish
+_last_used: dict[str, float] = {}  # label -> loop time of last successful sample (for idle keep-warm)
 
 
 def fire(coro) -> None:
@@ -227,6 +231,36 @@ async def health():
     return {"ok": True, "contestants": list(OURS) + list(FRONTIER)}
 
 
+async def _warm_one(label: str) -> None:
+    """Sample once to load/keep the Tinker checkpoint hot (first call loads the 975B model)."""
+    try:
+        t0 = asyncio.get_event_loop().time()
+        await sample_ours(label, "a warm up topic")
+        _last_used[label] = asyncio.get_event_loop().time()
+        print(f"[warmup] {label} ready {_last_used[label] - t0:.1f}s", flush=True)
+    except Exception as e:
+        print(f"[warmup] {label} failed: {type(e).__name__}: {str(e)[:120]}", flush=True)
+
+
+async def _keepwarm_loop() -> None:
+    """Idle-only: ping a checkpoint only if no real round (or ping) has exercised it
+    within KEEPWARM_SEC. During live traffic the pinned R6 stays hot for free."""
+    while True:
+        await asyncio.sleep(min(KEEPWARM_SEC, 45))
+        now = asyncio.get_event_loop().time()
+        for lb in OURS:
+            if now - _last_used.get(lb, 0.0) >= KEEPWARM_SEC:
+                fire(_warm_one(lb))
+
+
+@app.on_event("startup")
+async def _startup_warm() -> None:
+    for lb in OURS:
+        fire(_warm_one(lb))
+    if KEEPWARM_SEC > 0:
+        fire(_keepwarm_loop())
+
+
 _pending: dict[str, int] = {}  # session -> in-flight generations
 
 
@@ -237,13 +271,19 @@ async def _generate_round(round_id: str, topic: str, session: str) -> None:
         async with httpx.AsyncClient() as http:
 
             async def guarded(label, coro):
+                t0 = asyncio.get_event_loop().time()
                 try:
                     timeout = TINKER_TIMEOUT if label in OURS else OR_TIMEOUT
                     joke = await asyncio.wait_for(coro, timeout=timeout + 5)
+                    dt = asyncio.get_event_loop().time() - t0
                     if joke and len(joke.split()) <= 120:
+                        _last_used[label] = t0 + dt
+                        print(f"[gen] {label}: ok {dt:.1f}s {len(joke.split())}w", flush=True)
                         return label, joke
-                except Exception:
-                    pass
+                    print(f"[gen] {label}: DROP {dt:.1f}s {'empty' if not joke else str(len(joke.split()))+'w_too_long'}", flush=True)
+                except Exception as e:
+                    dt = asyncio.get_event_loop().time() - t0
+                    print(f"[gen] {label}: FAIL {dt:.1f}s {type(e).__name__}: {str(e)[:150]}", flush=True)
                 return label, ""
 
             # pin the flagship, rotate 5 of the rest -> SHOWN-wide round
